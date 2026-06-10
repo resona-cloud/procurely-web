@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const posts = [
+  {
+    slug: 'how-to-find-state-contracts',
+    title: 'How to Find State & Local Government Contracts as a Small Business',
+    excerpt: 'Most small businesses only know about federal contracting. Here\'s why state and local is often a better starting point — and how to find the opportunities.',
+    category: 'Procurement Basics',
+    date: 'June 2025',
+    readTime: '7 min read',
+    emoji: '🏛️',
+  },
+  {
+    slug: 'bid-no-bid-framework',
+    title: 'The Bid/No-Bid Decision: A Framework for Small Business Contractors',
+    excerpt: 'Chasing every RFP is a fast way to burn out and lose money. Here\'s a structured framework for deciding which opportunities are worth your time.',
+    category: 'Strategy',
+    date: 'May 2025',
+    readTime: '6 min read',
+    emoji: '⚖️',
+  },
+  {
+    slug: 'compatibility-scoring-explained',
+    title: 'How Procurely\'s Compatibility Scoring Works',
+    excerpt: 'A behind-the-scenes look at the 9 factors that determine whether an opportunity is a strong match for your business — and why each one matters.',
+    category: 'Product',
+    date: 'May 2025',
+    readTime: '5 min read',
+    emoji: '📊',
+  },
+];
+---
+
+<BaseLayout title="Blog — Procurely" description="Practical guides on finding and winning state and local government contracts for small businesses.">
+
+  <div class="blog-hero">
+    <div class="container">
+      <span class="tag" style="margin-bottom:16px;display:inline-flex;">GovCon Resources</span>
+      <h1 class="blog-hero__title">Practical GovCon intelligence<br/>for small businesses.</h1>
+      <p class="blog-hero__sub">Guides on finding, evaluating, and winning state and local government contracts.</p>
+    </div>
+  </div>
+
+  <div class="blog-index">
+    <div class="container">
+      <div class="blog-index__grid">
+        {posts.map(post => (
+          <a href={`/blog/${post.slug}`} class="blog-card">
+            <div class="blog-card__img">{post.emoji}</div>
+            <div class="blog-card__body">
+              <div class="blog-card__cat">{post.category}</div>
+              <div class="blog-card__title">{post.title}</div>
+              <p class="blog-card__excerpt">{post.excerpt}</p>
+              <div class="blog-card__meta">
+                <span>{post.date}</span>
+                <span>·</span>
+                <span>{post.readTime}</span>
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+
+</BaseLayout>

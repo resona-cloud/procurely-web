@@ -1,0 +1,64 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+export interface Props {
+  title: string;
+  description?: string;
+  pubDate: string;
+  category: string;
+  readTime?: string;
+}
+
+const { title, description, pubDate, category, readTime = '5 min read' } = Astro.props;
+
+const formatted = new Date(pubDate).toLocaleDateString('en-US', {
+  year: 'numeric', month: 'long', day: 'numeric',
+});
+---
+
+<BaseLayout title={`${title} — Procurely Blog`} description={description}>
+
+  <div class="post-header">
+    <div class="container">
+      <div class="post-header__cat">{category}</div>
+      <h1 class="post-header__title">{title}</h1>
+      <div class="post-header__meta">
+        <span>{formatted}</span>
+        <span>·</span>
+        <span>{readTime}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="post-layout">
+
+      <article class="post-content">
+        <slot />
+      </article>
+
+      <aside class="post-sidebar">
+        <div class="post-sidebar__box">
+          <div class="post-sidebar__title">Win more government contracts.</div>
+          <p style="font-size:13px;color:var(--slate);line-height:1.6;margin-bottom:0;">
+            Procurely gives small businesses the tools to find, assess, and pursue state and local government opportunities.
+          </p>
+          <a href="https://procurely-sigma.vercel.app/signup" class="post-sidebar__cta">
+            Get Started Free →
+          </a>
+        </div>
+
+        <div class="post-sidebar__box">
+          <div class="post-sidebar__title">More from the blog</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;">
+            <li><a href="/blog/how-to-find-state-contracts" style="font-size:13px;color:var(--blue);line-height:1.45;display:block;">How to Find State & Local Government Contracts</a></li>
+            <li><a href="/blog/bid-no-bid-framework" style="font-size:13px;color:var(--blue);line-height:1.45;display:block;">The Bid/No-Bid Decision: A Framework for Small Businesses</a></li>
+            <li><a href="/blog/compatibility-scoring-explained" style="font-size:13px;color:var(--blue);line-height:1.45;display:block;">How Compatibility Scoring Works</a></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+</BaseLayout>

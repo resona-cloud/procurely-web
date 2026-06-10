@@ -1,0 +1,413 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Procurely — Win More Government Contracts">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__grid">
+
+        <div class="hero__copy">
+          <div class="hero__eyebrow">
+            <span class="tag">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="5"/></svg>
+              State &amp; Local Government Procurement
+            </span>
+          </div>
+
+          <h1 class="hero__headline">
+            Stop guessing.<br/>
+            Start <em>winning</em><br/>
+            government work.
+          </h1>
+
+          <p class="hero__sub">
+            Procurely shows small businesses which government contracts they can actually win — before they spend a single hour on a proposal.
+          </p>
+
+          <div class="hero__actions">
+            <a href="https://procurely-sigma.vercel.app/signup" class="btn btn-primary btn-xl">
+              Start for Free
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-outline btn-xl">See how it works</a>
+          </div>
+
+          <div class="hero__trust">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="color:var(--emerald)"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Free plan available · No credit card required
+          </div>
+        </div>
+
+        <!-- Score Widget -->
+        <div class="hero__widget">
+          <div class="score-widget">
+            <div class="score-widget__header">
+              <div>
+                <div class="score-widget__opp-title">Custodial Services — Fulton County Admin Building</div>
+                <div class="score-widget__opp-meta">Fulton County · $280,000–$420,000 · Due in 18 days</div>
+              </div>
+              <div class="score-widget__badge">Live Opportunity</div>
+            </div>
+
+            <div class="score-gauge">
+              <div class="score-gauge__ring">
+                <svg width="88" height="88" viewBox="0 0 88 88">
+                  <circle class="score-gauge__ring-bg" cx="44" cy="44" r="36"/>
+                  <circle class="score-gauge__ring-fill" id="gaugeFill" cx="44" cy="44" r="36"/>
+                </svg>
+                <div class="score-gauge__number">
+                  87<span>%</span>
+                </div>
+              </div>
+              <div class="score-gauge__label">
+                <div class="score-gauge__label-title">Strong Match</div>
+                <div class="score-gauge__label-sub">Your profile aligns with 7 of 9 scoring factors for this opportunity.</div>
+              </div>
+            </div>
+
+            <div class="score-factors">
+              <div class="score-factor">
+                <div class="score-factor__label">Service Code Match</div>
+                <div class="score-factor__bar"><div class="score-factor__fill" style="--pct:100%" data-animate></div></div>
+                <div class="score-factor__pts">25/25</div>
+              </div>
+              <div class="score-factor">
+                <div class="score-factor__label">Past Performance</div>
+                <div class="score-factor__bar"><div class="score-factor__fill" style="--pct:100%" data-animate></div></div>
+                <div class="score-factor__pts">15/15</div>
+              </div>
+              <div class="score-factor">
+                <div class="score-factor__label">Contract Value Range</div>
+                <div class="score-factor__bar"><div class="score-factor__fill" style="--pct:100%" data-animate></div></div>
+                <div class="score-factor__pts">10/10</div>
+              </div>
+              <div class="score-factor">
+                <div class="score-factor__label">Set-Aside Eligibility</div>
+                <div class="score-factor__bar"><div class="score-factor__fill" style="--pct:67%" data-animate></div></div>
+                <div class="score-factor__pts">2/3</div>
+              </div>
+              <div class="score-factor">
+                <div class="score-factor__label">Geographic Match</div>
+                <div class="score-factor__bar"><div class="score-factor__fill" style="--pct:100%" data-animate></div></div>
+                <div class="score-factor__pts">5/5</div>
+              </div>
+            </div>
+
+            <button class="score-widget__action">
+              Run AI Bid/No-Bid Assessment →
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF BAR -->
+  <div class="proof-bar">
+    <div class="container">
+      <div class="proof-bar__inner">
+        <div class="proof-stat">
+          <div class="proof-stat__num">20+</div>
+          <div class="proof-stat__label">Georgia agencies tracked</div>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-stat">
+          <div class="proof-stat__num">9</div>
+          <div class="proof-stat__label">Compatibility scoring factors</div>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-stat">
+          <div class="proof-stat__num">AI</div>
+          <div class="proof-stat__label">Proposal generation</div>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-stat">
+          <div class="proof-stat__num">$0</div>
+          <div class="proof-stat__label">To get started</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROBLEM -->
+  <section class="problem">
+    <div class="container">
+      <div class="problem__inner">
+        <div>
+          <span class="tag problem__tag">The Reality</span>
+          <h2 class="problem__headline">Government contracting is hard. It shouldn't be this hard.</h2>
+          <p class="problem__body">
+            State and local government agencies spend billions with small businesses every year. Most of it goes to the same vendors — not because they're better, but because they have a system. You can build that system.
+          </p>
+          <ul class="problem__list">
+            <li>Procurement portals are fragmented across dozens of agencies</li>
+            <li>There's no standard way to know if an opportunity is worth pursuing</li>
+            <li>Writing proposals from scratch for every bid wastes dozens of hours</li>
+            <li>Tracking the pipeline across agencies and deadlines is a full-time job</li>
+          </ul>
+        </div>
+
+        <div class="problem__cards">
+          <div class="problem__card">
+            <div class="problem__card-label">Without Procurely</div>
+            <div class="problem__card-text">
+              You find an RFP on a county portal, spend <strong>3 hours reading it</strong>, then discover your business doesn't meet the bonding requirements. Time lost.
+            </div>
+          </div>
+          <div class="problem__card">
+            <div class="problem__card-label">With Procurely</div>
+            <div class="problem__card-text">
+              Procurely surfaces that same RFP with an <strong>87% compatibility score</strong> and flags the bonding gap before you open the document. Decide in 30 seconds.
+            </div>
+          </div>
+          <div class="problem__card">
+            <div class="problem__card-label">The difference</div>
+            <div class="problem__card-text">
+              BD intelligence previously available only to <strong>large contractors with full-time BD teams</strong> — now accessible to any small business.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Platform Features</span>
+        <h2 class="section-headline">Everything you need to run a serious BD operation</h2>
+        <p class="section-sub">Built specifically for state and local government procurement — not adapted from a federal tool.</p>
+      </div>
+
+      <div class="features__grid">
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🎯</div>
+          <div class="feature-card__title">Opportunity Radar</div>
+          <p class="feature-card__desc">Georgia government procurement opportunities pulled from agency portals into a single searchable feed — filtered to match your services and certifications.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📊</div>
+          <div class="feature-card__title">Compatibility Scoring</div>
+          <p class="feature-card__desc">A 9-factor per-opportunity score calculated against your org profile. Service codes, past performance, contract value, set-aside eligibility, geography, and more.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">⚖️</div>
+          <div class="feature-card__title">AI Bid/No-Bid Assessment</div>
+          <p class="feature-card__desc">Structured evaluation using the FAST® methodology. AI-assisted analysis of the full opportunity against your capabilities. Get a recommendation in minutes, not hours.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📋</div>
+          <div class="feature-card__title">Pursuit Workspace</div>
+          <p class="feature-card__desc">Assemble your pursuit team — contacts, personas, subcontractors, and equipment — in a structured workspace built around the opportunity's requirements.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">✍️</div>
+          <div class="feature-card__title">AI Proposal Builder</div>
+          <p class="feature-card__desc">Generate a 10-section proposal draft using your org profile and opportunity intelligence. Download as PDF or DOCX, or submit to a Procurely agent for final review.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🗂️</div>
+          <div class="feature-card__title">BD Pipeline</div>
+          <p class="feature-card__desc">Kanban pipeline with stage tracking, competitor and incumbent intelligence, and analytics so you know exactly where every pursuit stands.</p>
+        </div>
+
+        <div class="feature-card feature-card--wide">
+          <div class="feature-card__content">
+            <div class="feature-card__icon">🏢</div>
+            <div class="feature-card__title">Org Readiness Profile</div>
+            <p class="feature-card__desc">
+              An 8-section organizational profile — company info, financials, insurance and bonding, certifications, past performance, service codes, operations, and documents. Procurely uses this profile to score every opportunity in your radar automatically.
+            </p>
+          </div>
+          <div class="feature-card__visual">
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate);margin-bottom:4px;">Profile Completion</div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:12px;color:var(--slate-dark);width:140px;flex-shrink:0;">Company Info</span><div style="flex:1;height:6px;background:var(--border);border-radius:100px;overflow:hidden;"><div style="height:100%;width:100%;background:var(--blue);border-radius:100px;"></div></div><span style="font-size:11px;font-weight:700;color:var(--navy);width:32px;text-align:right;">100%</span></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:12px;color:var(--slate-dark);width:140px;flex-shrink:0;">Insurance &amp; Bonding</span><div style="flex:1;height:6px;background:var(--border);border-radius:100px;overflow:hidden;"><div style="height:100%;width:85%;background:var(--blue);border-radius:100px;"></div></div><span style="font-size:11px;font-weight:700;color:var(--navy);width:32px;text-align:right;">85%</span></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:12px;color:var(--slate-dark);width:140px;flex-shrink:0;">Certifications</span><div style="flex:1;height:6px;background:var(--border);border-radius:100px;overflow:hidden;"><div style="height:100%;width:100%;background:var(--emerald);border-radius:100px;"></div></div><span style="font-size:11px;font-weight:700;color:var(--navy);width:32px;text-align:right;">100%</span></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:12px;color:var(--slate-dark);width:140px;flex-shrink:0;">Past Performance</span><div style="flex:1;height:6px;background:var(--border);border-radius:100px;overflow:hidden;"><div style="height:100%;width:90%;background:var(--blue);border-radius:100px;"></div></div><span style="font-size:11px;font-weight:700;color:var(--navy);width:32px;text-align:right;">90%</span></div>
+              <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:12px;color:var(--slate-dark);width:140px;flex-shrink:0;">Services &amp; Codes</span><div style="flex:1;height:6px;background:var(--border);border-radius:100px;overflow:hidden;"><div style="height:100%;width:100%;background:var(--emerald);border-radius:100px;"></div></div><span style="font-size:11px;font-weight:700;color:var(--navy);width:32px;text-align:right;">100%</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">How It Works</span>
+        <h2 class="section-headline">From radar to signed contract in three steps</h2>
+        <p class="section-sub">A structured process that replaces the chaos of manual procurement research.</p>
+      </div>
+
+      <div class="how__steps">
+        <div class="how__step">
+          <div class="how__step-num">1</div>
+          <h3 class="how__step-title">Find &amp; Score</h3>
+          <p class="how__step-desc">Your opportunity radar surfaces relevant state and local contracts. Each one is scored against your org profile so you know instantly whether it's worth a closer look.</p>
+        </div>
+        <div class="how__step">
+          <div class="how__step-num">2</div>
+          <h3 class="how__step-title">Assess &amp; Decide</h3>
+          <p class="how__step-desc">Run a structured Bid/No-Bid assessment. Weigh the opportunity against your capabilities, capacity, and competitive position. Make the call with confidence.</p>
+        </div>
+        <div class="how__step">
+          <div class="how__step-num">3</div>
+          <h3 class="how__step-title">Build &amp; Submit</h3>
+          <p class="how__step-desc">Assemble your pursuit, generate your proposal with AI, and submit — directly or through a Procurely agent who polishes and delivers it for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Pricing</span>
+        <h2 class="section-headline">Simple, transparent pricing</h2>
+        <p class="section-sub">Start free. Upgrade when you're ready to pursue seriously.</p>
+      </div>
+
+      <div class="pricing__grid">
+
+        <div class="plan-card">
+          <div class="plan-card__name">Scout</div>
+          <div class="plan-card__price">Free</div>
+          <p class="plan-card__desc">Get started exploring what's out there. No time limit, no credit card.</p>
+          <ul class="plan-card__features">
+            <li>Opportunity radar</li>
+            <li>Pipeline up to 10 opportunities</li>
+            <li>1 team member</li>
+            <li>Weekly email digest</li>
+            <li>Basic pipeline board</li>
+          </ul>
+          <a href="https://procurely-sigma.vercel.app/signup" class="btn btn-outline plan-card__cta">Get Started Free</a>
+        </div>
+
+        <div class="plan-card plan-card--featured">
+          <div class="plan-card__badge">Most Popular</div>
+          <div class="plan-card__name">Agent</div>
+          <div class="plan-card__price"><sup>$</sup>149<span>/mo</span></div>
+          <p class="plan-card__desc">The full platform for small businesses serious about government contracting.</p>
+          <ul class="plan-card__features">
+            <li>Everything in Scout</li>
+            <li>Unlimited pipeline tracking</li>
+            <li>Compatibility scoring on every opportunity</li>
+            <li>Bid/No-Bid assessments</li>
+            <li>AI Proposal Builder</li>
+            <li>Org Readiness Profile</li>
+            <li>Pursuit workspace</li>
+            <li>Saved search profiles &amp; alerts</li>
+            <li>Dashboard analytics</li>
+            <li>Submit to Agent service</li>
+          </ul>
+          <a href="https://procurely-sigma.vercel.app/signup" class="btn btn-primary plan-card__cta">Start Free Trial</a>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-card__name">Team</div>
+          <div class="plan-card__price"><sup>$</sup>399<span>/mo</span></div>
+          <p class="plan-card__desc">For growing BD teams that need collaboration and deeper reporting.</p>
+          <ul class="plan-card__features">
+            <li>Everything in Agent</li>
+            <li>Up to 5 team members</li>
+            <li>Agency intel &amp; contacts CRM</li>
+            <li>Advanced pipeline analytics</li>
+            <li>Priority support</li>
+            <li>Custom scoring criteria</li>
+          </ul>
+          <a href="https://procurely-sigma.vercel.app/signup" class="btn btn-outline plan-card__cta">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG PREVIEW -->
+  <section class="blog-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">From the Blog</span>
+        <h2 class="section-headline">GovCon intelligence for small businesses</h2>
+        <p class="section-sub">Practical guides on finding and winning state and local government contracts.</p>
+      </div>
+
+      <div class="blog__grid">
+        <a href="/blog/how-to-find-state-contracts" class="blog-card">
+          <div class="blog-card__img">🏛️</div>
+          <div class="blog-card__body">
+            <div class="blog-card__cat">Procurement Basics</div>
+            <div class="blog-card__title">How to Find State &amp; Local Government Contracts as a Small Business</div>
+            <p class="blog-card__excerpt">Most small businesses only know about federal contracting. Here's why state and local is often a better starting point — and how to find the opportunities.</p>
+            <div class="blog-card__meta"><span>June 2025</span><span>·</span><span>7 min read</span></div>
+          </div>
+        </a>
+
+        <a href="/blog/bid-no-bid-framework" class="blog-card">
+          <div class="blog-card__img">⚖️</div>
+          <div class="blog-card__body">
+            <div class="blog-card__cat">Strategy</div>
+            <div class="blog-card__title">The Bid/No-Bid Decision: A Framework for Small Business Contractors</div>
+            <p class="blog-card__excerpt">Chasing every RFP is a fast way to burn out and lose money. Here's a structured framework for deciding which opportunities are worth your time.</p>
+            <div class="blog-card__meta"><span>May 2025</span><span>·</span><span>6 min read</span></div>
+          </div>
+        </a>
+
+        <a href="/blog/compatibility-scoring-explained" class="blog-card">
+          <div class="blog-card__img">📊</div>
+          <div class="blog-card__body">
+            <div class="blog-card__cat">Product</div>
+            <div class="blog-card__title">How Procurely's Compatibility Scoring Works</div>
+            <p class="blog-card__excerpt">A look at the 9 factors that determine whether an opportunity is a strong match for your business — and why each one matters.</p>
+            <div class="blog-card__meta"><span>May 2025</span><span>·</span><span>5 min read</span></div>
+          </div>
+        </a>
+      </div>
+
+      <div class="blog__cta">
+        <a href="/blog" class="btn btn-outline btn-lg">View All Posts →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-section__headline">Your next government contract<br/>is already posted.</h2>
+      <p class="cta-section__sub">Start for free. See your compatibility scores. Know which opportunities are worth pursuing before you open a single RFP.</p>
+      <div class="cta-section__actions">
+        <a href="https://procurely-sigma.vercel.app/signup" class="btn btn-white btn-xl">Get Started Free</a>
+        <a href="#features" class="btn btn-outline-white btn-xl">See the Platform</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<script>
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      const fill = document.getElementById('gaugeFill');
+      if (fill) fill.classList.add('animated');
+      document.querySelectorAll('.score-factor__fill[data-animate]').forEach(el => {
+        el.classList.add('animated');
+      });
+    }, 400);
+  });
+</script>
