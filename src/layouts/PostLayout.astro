@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import '../styles/blog.css';
 
 export interface Props {
   title: string;
@@ -40,7 +41,7 @@ const formatted = new Date(pubDate).toLocaleDateString('en-US', {
       <aside class="post-sidebar">
         <div class="post-sidebar__box">
           <div class="post-sidebar__title">Win more government contracts.</div>
-          <p style="font-size:13px;color:var(--slate);line-height:1.6;margin-bottom:0;">
+          <p style="font-size:13px;color:var(--muted-l);line-height:1.6;margin-bottom:0;font-weight:300;">
             Procurely gives small businesses the tools to find, assess, and pursue state and local government opportunities.
           </p>
           <a href="https://procurely-sigma.vercel.app/signup" class="post-sidebar__cta">

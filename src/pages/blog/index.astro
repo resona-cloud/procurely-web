@@ -1,35 +1,15 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/blog.css';
+import { posts as allPosts } from '../../data/posts';
 
-const posts = [
-  {
-    slug: 'how-to-find-state-contracts',
-    title: 'How to Find State & Local Government Contracts as a Small Business',
-    excerpt: 'Most small businesses only know about federal contracting. Here\'s why state and local is often a better starting point — and how to find the opportunities.',
-    category: 'Procurement Basics',
-    date: 'June 2025',
-    readTime: '7 min read',
-    emoji: '🏛️',
-  },
-  {
-    slug: 'bid-no-bid-framework',
-    title: 'The Bid/No-Bid Decision: A Framework for Small Business Contractors',
-    excerpt: 'Chasing every RFP is a fast way to burn out and lose money. Here\'s a structured framework for deciding which opportunities are worth your time.',
-    category: 'Strategy',
-    date: 'May 2025',
-    readTime: '6 min read',
-    emoji: '⚖️',
-  },
-  {
-    slug: 'compatibility-scoring-explained',
-    title: 'How Procurely\'s Compatibility Scoring Works',
-    excerpt: 'A behind-the-scenes look at the 9 factors that determine whether an opportunity is a strong match for your business — and why each one matters.',
-    category: 'Product',
-    date: 'May 2025',
-    readTime: '5 min read',
-    emoji: '📊',
-  },
-];
+const posts = [...allPosts]
+  .sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime())
+  .map((post) => ({
+    ...post,
+    excerpt: post.description,
+    date: new Date(post.pubDate).toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' }),
+  }));
 ---
 
 <BaseLayout title="Blog — Procurely" description="Practical guides on finding and winning state and local government contracts for small businesses.">
@@ -47,7 +27,7 @@ const posts = [
       <div class="blog-index__grid">
         {posts.map(post => (
           <a href={`/blog/${post.slug}`} class="blog-card">
-            <div class="blog-card__img">{post.emoji}</div>
+            <div class="blog-card__img"><span class="blog-card__img-label">{post.category}</span></div>
             <div class="blog-card__body">
               <div class="blog-card__cat">{post.category}</div>
               <div class="blog-card__title">{post.title}</div>

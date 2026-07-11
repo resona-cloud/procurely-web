@@ -1,0 +1,574 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="The Market — Procurely"
+  description="The Procurely Capital Index tracks Georgia state and local procurement in real time — active market volume, open opportunities, set-aside concentration, and county-level intelligence."
+>
+
+  <!-- ══ PAGE HERO ══════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="page-hero__mesh"></div>
+    <div class="page-hero__grid-lines"></div>
+    <div class="page-hero__inner">
+      <div>
+        <div class="page-hero__eyebrow">
+          <div class="page-hero__live"></div>
+          Procurely Capital Index
+        </div>
+        <h1 class="page-hero__title">THE MARKET<br>HAS A <span>LIVE</span><br>SCORE.</h1>
+        <p class="page-hero__sub">Georgia state and local procurement — tracked, scored, and made readable for small businesses. Know where the money is before you decide where to compete.</p>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-val">$55.9B</span>
+            <span class="hero-stat-label">GA Annual Budget</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-val">159</span>
+            <span class="hero-stat-label">Counties Tracked</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-val">Live</span>
+            <span class="hero-stat-label">Data Refresh</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini PCI preview -->
+      <div class="hero-pci-preview">
+        <div class="hpci-header">
+          <div class="hpci-left">
+            <div class="hpci-title">Procurely Capital Index</div>
+            <div style="font-size:11px;color:var(--muted-d2);font-weight:300;margin-top:2px;">Georgia State &amp; Local Government Procurement</div>
+          </div>
+          <div class="hpci-badge"><div class="hpci-dot"></div>Live</div>
+        </div>
+        <div class="hpci-stats">
+          <div class="hpci-stat">
+            <span class="hpci-stat-val blue">$17.6M</span>
+            <span class="hpci-stat-label">Total Active Market</span>
+          </div>
+          <div class="hpci-stat">
+            <span class="hpci-stat-val green">22</span>
+            <span class="hpci-stat-label">Open Opportunities</span>
+          </div>
+          <div class="hpci-stat">
+            <span class="hpci-stat-val gold">$7.3M</span>
+            <span class="hpci-stat-label">Set Aside for SB</span>
+          </div>
+          <div class="hpci-stat">
+            <span class="hpci-stat-val blue">$798K</span>
+            <span class="hpci-stat-label">Avg Contract Value</span>
+          </div>
+        </div>
+        <div class="hpci-chart-label">Market Movement — 26 Weeks</div>
+        <svg class="hpci-chart" viewBox="0 0 400 60" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4F8EF7" stop-opacity="0.25"/>
+              <stop offset="100%" stop-color="#4F8EF7" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,35 L20,28 L40,32 L60,20 L80,25 L100,18 L120,30 L140,15 L160,22 L180,28 L200,35 L220,25 L240,30 L260,20 L280,28 L300,24 L320,30 L340,22 L360,28 L380,25 L400,30" fill="url(#hg)" stroke="none"/>
+          <path d="M0,35 L20,28 L40,32 L60,20 L80,25 L100,18 L120,30 L140,15 L160,22 L180,28 L200,35 L220,25 L240,30 L260,20 L280,28 L300,24 L320,30 L340,22 L360,28 L380,25 L400,30" fill="none" stroke="#4F8EF7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ WHY MARKET INTELLIGENCE MATTERS ═══════════ -->
+  <section class="sec-light" id="why">
+    <div class="ghost dark">01</div>
+    <div class="container">
+      <div class="eyebrow light reveal">Why It Matters</div>
+      <h2 class="sec-title-l reveal rd1">MOST CONTRACTORS<br>BID <span>BLIND.</span></h2>
+
+      <div class="why-grid reveal rd2">
+        <div class="why-copy">
+          <p>Georgia's procurement market is real, active, and measurable. <strong>Billions of dollars flow through state agencies, county governments, and municipalities every year</strong> — and a meaningful portion is legally required to go to small businesses. The problem isn't that the market is closed. The problem is that it's invisible.</p>
+          <p>Most small businesses find out about contracts through word of mouth, a colleague's tip, or a last-minute email. By then, there's no time to prepare a competitive proposal. The firms that win consistently aren't the most capable — they're the ones who saw the opportunity first and had time to prepare.</p>
+          <p>The Procurely Capital Index changes that. It aggregates procurement activity across all active Georgia channels and turns raw solicitation data into a readable market view — updated continuously, visible to every Procurely user, and broken down by the signals that actually drive pursuit decisions.</p>
+        </div>
+
+        <div class="why-cards">
+          <div class="why-card blue">
+            <div class="wc-icon" style="background:var(--blue-dim);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#4F8EF7"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div class="wc-title">See Where the Money Is</div>
+            <div class="wc-body">Know which counties and categories are generating the most procurement volume before you decide where to focus. Stop guessing. Let the data tell you where your next contract is most likely to come from.</div>
+          </div>
+          <div class="why-card green">
+            <div class="wc-icon" style="background:var(--green-dim);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#22C55E"><path d="M3.5 18.5l4-8 4 5 4-6 4 9H3.5z"/></svg>
+            </div>
+            <div class="wc-title">Time Your Pursuit</div>
+            <div class="wc-body">Market movement data shows whether volume is rising or falling in your category. Pursue aggressively when conditions are favorable. Conserve resources when they're not. Intelligence is a competitive advantage.</div>
+          </div>
+          <div class="why-card gold">
+            <div class="wc-icon" style="background:var(--gold-dim);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B"><path d="M12 2L4 5v6c0 5.25 3.4 10.15 8 11.93C16.6 21.15 20 16.25 20 11V5l-8-3zm-1.5 12.5l-3-3 1.06-1.06 1.94 1.94 4.44-4.44 1.06 1.06-5.5 5.5z"/></svg>
+            </div>
+            <div class="wc-title">Find Your Structural Edge</div>
+            <div class="wc-body">Set-aside volume tells you exactly where small business designations are concentrating. These are contracts where you have a built-in advantage — agencies are required to give you a shot before larger firms even qualify.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PCI DASHBOARD ══════════════════════════════ -->
+  <section class="sec-dark2" id="dashboard">
+    <div class="ghost">02</div>
+    <div class="container">
+      <div class="eyebrow reveal">The Dashboard</div>
+      <h2 class="sec-title-d reveal rd1">WHAT THE <span>PCI</span><br>SHOWS YOU.</h2>
+      <p class="sec-sub-d reveal rd2">Every active Procurely account has full PCI access — a live market dashboard tracking where procurement volume is concentrated, how it's moving, and where small businesses have the clearest path to a win.</p>
+
+      <div class="pci-dashboard reveal rd2">
+
+        <!-- Top bar -->
+        <div class="pci-topbar">
+          <div class="pci-topbar-left">
+            <div class="pci-topbar-title">Procurely Capital Index</div>
+            <div class="pci-topbar-badge">PCI</div>
+          </div>
+          <div class="pci-live-badge"><div class="pci-live-dot"></div>Live</div>
+          <div class="pci-topbar-sub">Georgia State &amp; Local Government Procurement Market</div>
+        </div>
+
+        <!-- Market tape -->
+        <div class="pci-tape">
+          <div class="pci-tape-track">
+            <div class="pci-tape-item"><span class="pci-tape-code">MARKET</span><span class="pci-tape-val">M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">DOG</span><span class="pci-tape-val">$2.0M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">BLB</span><span class="pci-tape-val">$1.5M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">COB</span><span class="pci-tape-val">$1.2M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">MCG</span><span class="pci-tape-val">$900K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">CHT</span><span class="pci-tape-val">$750K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">RCH</span><span class="pci-tape-val">$700K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">FLT</span><span class="pci-tape-val">$450K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">CLY</span><span class="pci-tape-val">$400K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">HNR</span><span class="pci-tape-val">$380K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <!-- duplicate for seamless loop -->
+            <div class="pci-tape-item"><span class="pci-tape-code">MARKET</span><span class="pci-tape-val">M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">DOG</span><span class="pci-tape-val">$2.0M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">BLB</span><span class="pci-tape-val">$1.5M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">COB</span><span class="pci-tape-val">$1.2M</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">MCG</span><span class="pci-tape-val">$900K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">CHT</span><span class="pci-tape-val">$750K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">RCH</span><span class="pci-tape-val">$700K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">FLT</span><span class="pci-tape-val">$450K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">CLY</span><span class="pci-tape-val">$400K</span><span class="pci-tape-chg">▲ 0%</span></div>
+            <div class="pci-tape-item"><span class="pci-tape-code">HNR</span><span class="pci-tape-val">$380K</span><span class="pci-tape-chg">▲ 0%</span></div>
+          </div>
+        </div>
+
+        <!-- Dashboard body -->
+        <div class="pci-body">
+
+          <!-- Stat cards -->
+          <div class="pci-stat-row">
+            <div class="pci-stat-card blue">
+              <span class="pci-stat-label">Total Active Market</span>
+              <span class="pci-stat-val">$17.6M</span>
+              <span class="pci-stat-sub">Open Georgia opportunities</span>
+            </div>
+            <div class="pci-stat-card green">
+              <span class="pci-stat-label">Open Opportunities</span>
+              <span class="pci-stat-val">22</span>
+              <span class="pci-stat-sub">Active solicitations</span>
+            </div>
+            <div class="pci-stat-card gold">
+              <span class="pci-stat-label">Set Aside for SB</span>
+              <span class="pci-stat-val">$7.3M</span>
+              <span class="pci-stat-sub">Small business designated</span>
+            </div>
+            <div class="pci-stat-card blue">
+              <span class="pci-stat-label">Avg Contract Value</span>
+              <span class="pci-stat-val">$798K</span>
+              <span class="pci-stat-sub">Per open opportunity</span>
+            </div>
+          </div>
+
+          <!-- Market movement chart -->
+          <div class="pci-bottom">
+            <div class="pci-chart-card">
+              <div class="pci-chart-header">
+                <div class="pci-chart-title">Market Movement — 26 Weeks</div>
+                <div class="pci-chart-tabs">
+                  <div class="pci-tab active">Volume</div>
+                  <div class="pci-tab">Count</div>
+                  <div class="pci-tab">Set-aside</div>
+                </div>
+              </div>
+              <svg class="pci-chart-svg" viewBox="0 0 900 100" preserveAspectRatio="none">
+                <line class="chart-grid-line" x1="0" y1="25" x2="900" y2="25"></line>
+                <line class="chart-grid-line" x1="0" y1="50" x2="900" y2="50"></line>
+                <line class="chart-grid-line" x1="0" y1="75" x2="900" y2="75"></line>
+                <text class="chart-axis-label" x="4" y="22">20</text>
+                <text class="chart-axis-label" x="4" y="47">14</text>
+                <text class="chart-axis-label" x="4" y="72">8</text>
+                <text class="chart-axis-label" x="4" y="97">0</text>
+                <text class="chart-axis-label" x="100" y="97">Jan 11</text>
+                <text class="chart-axis-label" x="240" y="97">Feb 2</text>
+                <text class="chart-axis-label" x="380" y="97">Mar 1</text>
+                <text class="chart-axis-label" x="510" y="97">Mar 23</text>
+                <text class="chart-axis-label" x="640" y="97">Apr 13</text>
+                <text class="chart-axis-label" x="760" y="97">May 4</text>
+                <path class="chart-area" d="M40,55 L75,45 L110,50 L145,32 L180,40 L215,28 L250,48 L285,24 L320,35 L355,45 L390,55 L425,40 L460,48 L495,32 L530,44 L565,38 L600,48 L635,35 L670,44 L705,40 L740,48 L775,40 L810,45 L845,42 L880,46 L880,95 L40,95 Z"></path>
+                <path class="chart-line" d="M40,55 L75,45 L110,50 L145,32 L180,40 L215,28 L250,48 L285,24 L320,35 L355,45 L390,55 L425,40 L460,48 L495,32 L530,44 L565,38 L600,48 L635,35 L670,44 L705,40 L740,48 L775,40 L810,45 L845,42 L880,46"></path>
+              </svg>
+            </div>
+          </div>
+
+          <!-- County + Category -->
+          <div class="pci-data-row">
+            <div class="pci-leaderboard">
+              <div class="pci-section-title">County Leaderboard</div>
+              <div class="pci-county-row">
+                <span class="pci-rank">1</span>
+                <div class="pci-county-bars">
+                  <div class="pci-bar active" style="height:14px;"></div>
+                  <div class="pci-bar active" style="height:10px;"></div>
+                  <div class="pci-bar active" style="height:12px;"></div>
+                  <div class="pci-bar" style="height:6px;"></div>
+                </div>
+                <div class="pci-county-info"><div class="pci-county-code">GWN</div><div class="pci-county-name">Gwinnett</div></div>
+                <span class="pci-county-val">$4.3M</span>
+                <span class="pci-county-chg">▲ 0%</span>
+              </div>
+              <div class="pci-county-row">
+                <span class="pci-rank">2</span>
+                <div class="pci-county-bars">
+                  <div class="pci-bar active" style="height:12px;"></div>
+                  <div class="pci-bar active" style="height:8px;"></div>
+                  <div class="pci-bar" style="height:5px;"></div>
+                  <div class="pci-bar" style="height:4px;"></div>
+                </div>
+                <div class="pci-county-info"><div class="pci-county-code">DOG</div><div class="pci-county-name">Douglas</div></div>
+                <span class="pci-county-val">$2.0M</span>
+                <span class="pci-county-chg">▲ 0%</span>
+              </div>
+              <div class="pci-county-row">
+                <span class="pci-rank">3</span>
+                <div class="pci-county-bars">
+                  <div class="pci-bar active" style="height:10px;"></div>
+                  <div class="pci-bar active" style="height:6px;"></div>
+                  <div class="pci-bar" style="height:4px;"></div>
+                  <div class="pci-bar" style="height:3px;"></div>
+                </div>
+                <div class="pci-county-info"><div class="pci-county-code">BLB</div><div class="pci-county-name">Bibb</div></div>
+                <span class="pci-county-val">$1.5M</span>
+                <span class="pci-county-chg">▲ 0%</span>
+              </div>
+              <div class="pci-county-row">
+                <span class="pci-rank">4</span>
+                <div class="pci-county-bars">
+                  <div class="pci-bar active" style="height:9px;"></div>
+                  <div class="pci-bar active" style="height:5px;"></div>
+                  <div class="pci-bar" style="height:3px;"></div>
+                  <div class="pci-bar" style="height:2px;"></div>
+                </div>
+                <div class="pci-county-info"><div class="pci-county-code">COB</div><div class="pci-county-name">Cobb</div></div>
+                <span class="pci-county-val">$1.2M</span>
+                <span class="pci-county-chg">▲ 0%</span>
+              </div>
+              <div class="pci-county-row">
+                <span class="pci-rank">5</span>
+                <div class="pci-county-bars">
+                  <div class="pci-bar active" style="height:7px;"></div>
+                  <div class="pci-bar" style="height:4px;"></div>
+                  <div class="pci-bar" style="height:2px;"></div>
+                  <div class="pci-bar" style="height:2px;"></div>
+                </div>
+                <div class="pci-county-info"><div class="pci-county-code">MCG</div><div class="pci-county-name">McIntosh</div></div>
+                <span class="pci-county-val">$900K</span>
+                <span class="pci-county-chg">▲ 0%</span>
+              </div>
+            </div>
+
+            <div class="pci-categories">
+              <div class="pci-section-title">Market by Category</div>
+              <div class="pci-cat-row">
+                <div class="pci-cat-dot" style="background:var(--blue);"></div>
+                <span class="pci-cat-name">Construction</span>
+                <div class="pci-cat-bar-wrap"><div class="pci-cat-bar-fill" style="width:34%;background:var(--blue);"></div></div>
+                <span class="pci-cat-pct">34%</span>
+              </div>
+              <div class="pci-cat-row">
+                <div class="pci-cat-dot" style="background:rgba(79,142,247,0.5);"></div>
+                <span class="pci-cat-name">Professional Svcs</span>
+                <div class="pci-cat-bar-wrap"><div class="pci-cat-bar-fill" style="width:22%;background:rgba(79,142,247,0.5);"></div></div>
+                <span class="pci-cat-pct">22%</span>
+              </div>
+              <div class="pci-cat-row">
+                <div class="pci-cat-dot" style="background:var(--green);"></div>
+                <span class="pci-cat-name">IT</span>
+                <div class="pci-cat-bar-wrap"><div class="pci-cat-bar-fill" style="width:18%;background:var(--green);"></div></div>
+                <span class="pci-cat-pct">18%</span>
+              </div>
+              <div class="pci-cat-row">
+                <div class="pci-cat-dot" style="background:var(--gold);"></div>
+                <span class="pci-cat-name">Facilities</span>
+                <div class="pci-cat-bar-wrap"><div class="pci-cat-bar-fill" style="width:14%;background:var(--gold);"></div></div>
+                <span class="pci-cat-pct">14%</span>
+              </div>
+              <div class="pci-cat-row">
+                <div class="pci-cat-dot" style="background:var(--pink);"></div>
+                <span class="pci-cat-name">Transportation</span>
+                <div class="pci-cat-bar-wrap"><div class="pci-cat-bar-fill" style="width:8%;background:var(--pink);"></div></div>
+                <span class="pci-cat-pct">8%</span>
+              </div>
+              <div class="pci-cat-row">
+                <div class="pci-cat-dot" style="background:var(--muted-d2);"></div>
+                <span class="pci-cat-name">Other</span>
+                <div class="pci-cat-bar-wrap"><div class="pci-cat-bar-fill" style="width:4%;background:var(--muted-d2);"></div></div>
+                <span class="pci-cat-pct">4%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pci-disclaimer">Sample data shown. Live market data updates continuously for active Procurely accounts.</div>
+        </div>
+      </div>
+
+      <div class="callout-d reveal rd3" style="margin-top: 24px;">
+        <div class="ci-box"><div class="ci-sym">→</div></div>
+        <div>
+          <p class="callout-text-d"><strong>The PCI is included in every Procurely plan.</strong> Scout, Agent, Team, and Sub Pro users all have access to the live market dashboard. The firms paying attention to this data are the ones who show up prepared — they know which agencies are active, which categories are moving, and where the set-aside dollars are concentrating before they ever open a solicitation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ READING THE SIGNALS ════════════════════════ -->
+  <section class="sec-light2" id="signals">
+    <div class="ghost dark">03</div>
+    <div class="container">
+      <div class="eyebrow light reveal">How to Use It</div>
+      <h2 class="sec-title-l reveal rd1">EVERY NUMBER<br>TELLS YOU <span>SOMETHING.</span></h2>
+      <p class="sec-sub-l reveal rd2">The PCI isn't a scoreboard — it's a decision tool. Here's what each signal means and what a smart contractor does with it.</p>
+
+      <div class="signals-grid reveal rd2">
+        <div class="signal-card blue">
+          <div class="sig-eyebrow">Total Active Market</div>
+          <div class="sig-title">The Overall Temperature</div>
+          <div class="sig-body">This is the full dollar volume of open solicitations right now. <strong>When it's high, the market is active and pursuit makes sense.</strong> When it drops, you're competing for fewer contracts against the same number of firms — the PCI tells you before your pipeline does. Use it to calibrate how aggressively to pursue in any given month.</div>
+        </div>
+        <div class="signal-card gold">
+          <div class="sig-eyebrow">Set-Aside Volume</div>
+          <div class="sig-title">Your Built-In Advantage</div>
+          <div class="sig-body">The portion of the market designated for small businesses. <strong>A high set-aside ratio means agencies are actively mandating SB participation.</strong> When set-aside volume is concentrated — as it often is in construction and professional services — you have a structural advantage before the proposal is even written. Target these first.</div>
+        </div>
+        <div class="signal-card green">
+          <div class="sig-eyebrow">County Leaderboard</div>
+          <div class="sig-title">Where to Point Your Compass</div>
+          <div class="sig-body">Procurement isn't evenly distributed across Georgia's 159 counties. <strong>The leaderboard shows where volume is concentrating</strong> — so you can align your geographic focus with where the money actually is. If Gwinnett is running hot and you service that area, that's where you sharpen your targeting. If a county you've never considered is climbing the board, that's a signal worth investigating.</div>
+        </div>
+        <div class="signal-card pink">
+          <div class="sig-eyebrow">Market by Category</div>
+          <div class="sig-title">Know Your Category's Moment</div>
+          <div class="sig-body">Which service categories are driving procurement right now. <strong>If construction is 34% of the market and you're a construction firm, conditions are favorable.</strong> If your category is underrepresented, you either need to wait for a cycle shift or expand your Index Code coverage to capture adjacent opportunities. The PCI shows you the category map before you commit to a pursuit strategy.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CTA ════════════════════════════════════════ -->
+  <section class="cta-section">
+    <h2 class="cta-title reveal">SEE YOUR<br>MARKET.</h2>
+    <p class="cta-sub reveal rd1">The PCI is live inside every Procurely account.</p>
+    <a href="https://procurely-sigma.vercel.app/signup" class="cta-btn reveal rd2">Get Started Free</a>
+    <a href="https://calendly.com/operations-resona/welcome-to-procurely" target="_blank" class="cta-demo reveal rd3">Or book a demo →</a>
+    <div class="cta-contact reveal rd4">
+      <a href="mailto:sales@resona.io">sales@resona.io</a>
+      <br>Procurely is a Resona.io product · Georgia-First Government Procurement Intelligence
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* ── PAGE HERO OVERRIDES (2-col layout, distinct mesh sizing/speed) ── */
+  .page-hero { min-height: 56vh; background: var(--navy); }
+  .page-hero__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+
+  /* Motion element 1/3: hero mesh blobs — page-scoped, distinct speed/size from the shared page-hero mesh */
+  .page-hero__mesh::before { animation: mesh1m 4s ease-in-out infinite alternate; }
+  .page-hero__mesh::after {
+    width: 400px; height: 400px;
+    background: radial-gradient(ellipse at center, rgba(34,197,94,0.06) 0%, transparent 70%);
+    bottom: -80px; left: 80px; top: auto; right: auto;
+    animation: mesh2m 5s ease-in-out infinite alternate;
+  }
+  @keyframes mesh1m { from { transform: translate(0,0) scale(1); } to { transform: translate(-60px,80px) scale(1.15); } }
+  @keyframes mesh2m { from { transform: translate(0,0) scale(1); } to { transform: translate(80px,-60px) scale(1.2); } }
+
+  .page-hero__eyebrow { display: flex; align-items: center; gap: 8px; }
+
+  /* Motion element 3/3: pulsing live-dot indicators (hero eyebrow, mini PCI preview, dashboard topbar) */
+  .page-hero__live { width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:0.4; transform:scale(0.7); } }
+
+  /* Hero mini stat strip */
+  .hero-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: var(--border-d); border: 1px solid var(--border-d); border-radius: 2px; overflow: hidden; }
+  .hero-stat { background: rgba(28,43,58,0.8); padding: 16px 18px; }
+  .hero-stat-val { font-family: var(--font-d); font-size: 28px; letter-spacing: 0.04em; color: var(--blue); display: block; line-height: 1; }
+  .hero-stat-label { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted-d2); margin-top: 4px; display: block; }
+
+  /* Hero right — mini PCI preview */
+  .hero-pci-preview { background: rgba(28,43,58,0.85); border: 1px solid var(--border-d); border-radius: 4px; padding: 20px; backdrop-filter: blur(8px); box-shadow: 0 0 0 1px rgba(79,142,247,0.08), 0 20px 48px rgba(0,0,0,0.4); }
+  .hpci-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border-d); }
+  .hpci-title { font-family: var(--font-d); font-size: 16px; letter-spacing: 0.1em; color: rgba(255,255,255,0.85); }
+  .hpci-badge { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green); background: var(--green-dim); border: 1px solid rgba(34,197,94,0.2); padding: 3px 10px; border-radius: 20px; display: flex; align-items: center; gap: 5px; }
+  .hpci-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green); animation: pulse 2s ease-in-out infinite; }
+
+  .hpci-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px; }
+  .hpci-stat { background: rgba(255,255,255,0.03); border: 1px solid var(--border-d); border-radius: 2px; padding: 10px 12px; }
+  .hpci-stat-val { font-family: var(--font-d); font-size: 20px; letter-spacing: 0.04em; display: block; line-height: 1; margin-bottom: 3px; }
+  .hpci-stat-val.blue  { color: var(--blue); }
+  .hpci-stat-val.green { color: var(--green); }
+  .hpci-stat-val.gold  { color: var(--gold); }
+  .hpci-stat-label { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-d2); }
+
+  .hpci-chart-label { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-d2); margin-bottom: 8px; }
+  .hpci-chart { width: 100%; height: 60px; }
+
+  /* ── WHY IT MATTERS ───────────────────────────── */
+  .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; margin-bottom: 48px; }
+  .why-copy p { font-size: 15px; color: var(--muted-l); line-height: 1.75; font-weight: 300; margin-bottom: 18px; }
+  .why-copy p:last-child { margin-bottom: 0; }
+  .why-copy strong { color: var(--ink); font-weight: 500; }
+
+  .why-cards { display: flex; flex-direction: column; gap: 10px; }
+  .why-card { background: #fff; border: 0.5px solid var(--border-l); border-radius: 3px; padding: 22px 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.04); transition: box-shadow 0.2s, transform 0.2s; position: relative; overflow: hidden; }
+  .why-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,0.09); transform: translateY(-1px); }
+  .why-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; }
+  .why-card.blue::before  { background: var(--blue); }
+  .why-card.green::before { background: var(--green); }
+  .why-card.gold::before  { background: var(--gold); }
+  .wc-icon { width: 34px; height: 34px; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .wc-icon svg { display: block; }
+  .wc-title { font-weight: 500; font-size: 14px; color: var(--ink); margin-bottom: 5px; }
+  .wc-body  { font-size: 12.5px; color: var(--muted-l); line-height: 1.62; font-weight: 300; }
+
+  /* ── PCI DASHBOARD MOCKUP ─────────────────────── */
+  .pci-dashboard {
+    background: rgba(13,13,13,0.5);
+    border: 1px solid var(--border-d);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px rgba(79,142,247,0.06), 0 32px 80px rgba(0,0,0,0.5);
+  }
+
+  .pci-topbar {
+    background: rgba(28,43,58,0.9);
+    border-bottom: 1px solid var(--border-d);
+    padding: 12px 20px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .pci-topbar-left { display: flex; align-items: center; gap: 12px; }
+  .pci-topbar-title { font-family: var(--font-d); font-size: 15px; letter-spacing: 0.1em; color: rgba(255,255,255,0.85); }
+  .pci-topbar-badge { font-family: var(--font-m); font-size: 7.5px; letter-spacing: 0.12em; text-transform: uppercase; background: var(--blue-dim); color: var(--blue); border: 1px solid var(--blue-glow); padding: 2px 8px; border-radius: 2px; }
+  .pci-live-badge { font-family: var(--font-m); font-size: 7.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green); background: var(--green-dim); border: 1px solid rgba(34,197,94,0.2); padding: 3px 8px; border-radius: 20px; display: flex; align-items: center; gap: 4px; }
+  .pci-live-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green); animation: pulse 2s ease-in-out infinite; }
+  .pci-topbar-sub { font-size: 11px; color: var(--muted-d2); font-weight: 300; }
+
+  /* Motion element 2/3: PCI tape ticker inside the dashboard mockup */
+  .pci-tape { background: rgba(0,0,0,0.2); border-bottom: 1px solid var(--border-d); padding: 7px 0; overflow: hidden; position: relative; }
+  .pci-tape::before, .pci-tape::after { content: ''; position: absolute; top: 0; bottom: 0; width: 40px; z-index: 2; pointer-events: none; }
+  .pci-tape::before { left: 0; background: linear-gradient(to right, rgba(28,43,58,0.9), transparent); }
+  .pci-tape::after  { right: 0; background: linear-gradient(to left, rgba(28,43,58,0.9), transparent); }
+  .pci-tape-track { display: flex; width: max-content; animation: tape 20s linear infinite; }
+  @keyframes tape { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .pci-tape-item { display: flex; align-items: center; gap: 8px; padding: 0 20px; border-right: 1px solid var(--border-d); white-space: nowrap; }
+  .pci-tape-code { font-family: var(--font-m); font-size: 9px; letter-spacing: 0.1em; color: rgba(255,255,255,0.5); font-weight: 500; }
+  .pci-tape-val  { font-family: var(--font-m); font-size: 9px; color: rgba(255,255,255,0.7); }
+  .pci-tape-chg  { font-family: var(--font-m); font-size: 8px; color: var(--green); }
+
+  .pci-body { padding: 20px; }
+
+  .pci-stat-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 8px; margin-bottom: 16px; }
+  .pci-stat-card { background: var(--navy-mid); border: 1px solid var(--border-d); border-radius: 3px; padding: 14px 16px; position: relative; overflow: hidden; }
+  .pci-stat-card::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; }
+  .pci-stat-card.blue::after  { background: var(--blue); }
+  .pci-stat-card.green::after { background: var(--green); }
+  .pci-stat-card.gold::after  { background: var(--gold); }
+  .pci-stat-label { font-family: var(--font-m); font-size: 7.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-d2); margin-bottom: 6px; display: block; }
+  .pci-stat-val { font-family: var(--font-d); font-size: 26px; letter-spacing: 0.02em; line-height: 1; display: block; margin-bottom: 4px; }
+  .pci-stat-card.blue  .pci-stat-val { color: var(--blue); }
+  .pci-stat-card.green .pci-stat-val { color: var(--green); }
+  .pci-stat-card.gold  .pci-stat-val { color: var(--gold); }
+  .pci-stat-sub { font-size: 10px; color: var(--muted-d2); font-weight: 300; }
+
+  .pci-bottom { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 12px; }
+  .pci-chart-card { background: var(--navy-mid); border: 1px solid var(--border-d); border-radius: 3px; padding: 16px; }
+  .pci-chart-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+  .pci-chart-title { font-family: var(--font-m); font-size: 8.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+  .pci-chart-tabs { display: flex; gap: 4px; }
+  .pci-tab { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px; border-radius: 2px; cursor: pointer; color: var(--muted-d2); border: 1px solid transparent; }
+  .pci-tab.active { background: var(--blue-dim); color: var(--blue); border-color: var(--blue-glow); }
+
+  .pci-chart-svg { width: 100%; height: 100px; overflow: visible; }
+  .chart-grid-line { stroke: rgba(255,255,255,0.05); stroke-width: 1; }
+  .chart-area { fill: rgba(79,142,247,0.06); }
+  .chart-line { fill: none; stroke: var(--blue); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .chart-axis-label { font-family: 'DM Mono', monospace; font-size: 9px; fill: rgba(255,255,255,0.22); }
+
+  .pci-data-row { display: grid; grid-template-columns: 3fr 2fr; gap: 12px; }
+
+  .pci-leaderboard { background: var(--navy-mid); border: 1px solid var(--border-d); border-radius: 3px; padding: 16px; }
+  .pci-section-title { font-family: var(--font-m); font-size: 8.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 12px; }
+  .pci-county-row { display: grid; grid-template-columns: 20px 24px 1fr auto auto; gap: 8px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--border-d); }
+  .pci-county-row:last-child { border-bottom: none; }
+  .pci-rank { font-family: var(--font-m); font-size: 9px; color: var(--muted-d2); }
+  .pci-county-bars { display: flex; gap: 2px; align-items: flex-end; height: 16px; }
+  .pci-bar { width: 4px; border-radius: 1px; background: rgba(79,142,247,0.3); }
+  .pci-bar.active { background: var(--blue); }
+  .pci-county-code { font-family: var(--font-m); font-size: 9px; color: rgba(255,255,255,0.7); font-weight: 500; letter-spacing: 0.08em; }
+  .pci-county-name { font-size: 10px; color: var(--muted-d2); font-weight: 300; }
+  .pci-county-val { font-family: var(--font-m); font-size: 10px; color: rgba(255,255,255,0.7); text-align: right; }
+  .pci-county-chg { font-family: var(--font-m); font-size: 9px; color: var(--green); text-align: right; }
+
+  .pci-categories { background: var(--navy-mid); border: 1px solid var(--border-d); border-radius: 3px; padding: 16px; }
+  .pci-cat-row { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border-d); }
+  .pci-cat-row:last-child { border-bottom: none; }
+  .pci-cat-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+  .pci-cat-name { font-size: 11px; color: rgba(255,255,255,0.6); font-weight: 300; flex: 1; }
+  .pci-cat-bar-wrap { width: 80px; height: 3px; background: rgba(255,255,255,0.06); border-radius: 100px; overflow: hidden; flex-shrink: 0; }
+  .pci-cat-bar-fill { height: 100%; border-radius: 100px; }
+  .pci-cat-pct { font-family: var(--font-m); font-size: 9px; color: rgba(255,255,255,0.5); width: 28px; text-align: right; flex-shrink: 0; }
+
+  .pci-disclaimer { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.1em; color: rgba(255,255,255,0.18); text-align: center; padding-top: 12px; border-top: 1px solid var(--border-d); margin-top: 4px; }
+
+  /* ── READING THE SIGNALS ──────────────────────── */
+  .signals-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 10px; }
+  .signal-card { background: #fff; border: 0.5px solid var(--border-l); border-radius: 3px; padding: 28px 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.04); position: relative; overflow: hidden; transition: box-shadow 0.2s, transform 0.2s; }
+  .signal-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,0.09); transform: translateY(-2px); }
+  .signal-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+  .signal-card.blue::before  { background: var(--blue); }
+  .signal-card.green::before { background: var(--green); }
+  .signal-card.gold::before  { background: var(--gold); }
+  .signal-card.pink::before  { background: var(--pink); }
+  .sig-eyebrow { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted-l); margin-bottom: 10px; }
+  .sig-title { font-weight: 500; font-size: 16px; color: var(--ink); margin-bottom: 10px; line-height: 1.3; }
+  .sig-body { font-size: 13.5px; color: var(--muted-l); line-height: 1.68; font-weight: 300; }
+  .sig-body strong { color: var(--ink); font-weight: 500; }
+
+  /* ════════════════════════════════════════════════
+     RESPONSIVE
+  ════════════════════════════════════════════════ */
+  @media (max-width: 768px) {
+    .page-hero__inner { grid-template-columns: 1fr; }
+    .why-grid { grid-template-columns: 1fr; gap: 32px; }
+    .pci-data-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .hero-stats { grid-template-columns: 1fr; }
+    .hpci-stats { grid-template-columns: 1fr 1fr; }
+    .pci-stat-row { grid-template-columns: 1fr 1fr; }
+    .signals-grid { grid-template-columns: 1fr; }
+  }
+</style>

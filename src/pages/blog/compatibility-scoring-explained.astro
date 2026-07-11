@@ -1,13 +1,16 @@
 ---
 import PostLayout from '../../layouts/PostLayout.astro';
+import { posts } from '../../data/posts';
+
+const frontmatter = posts.find((p) => p.slug === 'compatibility-scoring-explained')!;
 ---
 
 <PostLayout
-  title="How Procurely's Compatibility Scoring Works"
-  description="A behind-the-scenes look at the 9 factors that determine whether an opportunity is a strong match for your business — and why each one matters."
-  pubDate="2025-05-08"
-  category="Product"
-  readTime="5 min read"
+  title={frontmatter.title}
+  description={frontmatter.description}
+  pubDate={frontmatter.pubDate}
+  category={frontmatter.category}
+  readTime={frontmatter.readTime}
 >
 
 <p>

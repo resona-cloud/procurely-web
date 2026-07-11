@@ -1,13 +1,16 @@
 ---
 import PostLayout from '../../layouts/PostLayout.astro';
+import { posts } from '../../data/posts';
+
+const frontmatter = posts.find((p) => p.slug === 'bid-no-bid-framework')!;
 ---
 
 <PostLayout
-  title="The Bid/No-Bid Decision: A Framework for Small Business Contractors"
-  description="Chasing every RFP is a fast way to burn out and lose money. Here's a structured framework for deciding which opportunities are worth your time."
-  pubDate="2025-05-15"
-  category="Strategy"
-  readTime="6 min read"
+  title={frontmatter.title}
+  description={frontmatter.description}
+  pubDate={frontmatter.pubDate}
+  category={frontmatter.category}
+  readTime={frontmatter.readTime}
 >
 
 <p>

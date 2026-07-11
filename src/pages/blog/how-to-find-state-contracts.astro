@@ -1,13 +1,16 @@
 ---
 import PostLayout from '../../layouts/PostLayout.astro';
+import { posts } from '../../data/posts';
+
+const frontmatter = posts.find((p) => p.slug === 'how-to-find-state-contracts')!;
 ---
 
 <PostLayout
-  title="How to Find State & Local Government Contracts as a Small Business"
-  description="Most small businesses only know about federal contracting. Here's why state and local is often a better starting point — and how to find the opportunities."
-  pubDate="2025-06-01"
-  category="Procurement Basics"
-  readTime="7 min read"
+  title={frontmatter.title}
+  description={frontmatter.description}
+  pubDate={frontmatter.pubDate}
+  category={frontmatter.category}
+  readTime={frontmatter.readTime}
 >
 
 <p>
