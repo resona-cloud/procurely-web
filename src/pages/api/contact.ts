@@ -1,0 +1,52 @@
+export const prerender = false;
+
+import type { APIRoute } from 'astro';
+import { Resend } from 'resend';
+
+const CONTACT_TO = 'sales@resona.io';
+const CONTACT_FROM = import.meta.env.CONTACT_FROM_EMAIL || process.env.CONTACT_FROM_EMAIL || 'Procurely <onboarding@resend.dev>';
+
+export const POST: APIRoute = async ({ request }) => {
+  let body: Record<string, unknown>;
+  try {
+    body = await request.json();
+  } catch {
+    return new Response(JSON.stringify({ error: 'Invalid request body' }), { status: 400 });
+  }
+
+  const name = typeof body.name === 'string' ? body.name.trim() : '';
+  const email = typeof body.email === 'string' ? body.email.trim() : '';
+  const company = typeof body.company === 'string' ? body.company.trim() : '';
+  const message = typeof body.message === 'string' ? body.message.trim() : '';
+
+  if (!name || !email || !message) {
+    return new Response(JSON.stringify({ error: 'Name, email, and message are required' }), { status: 400 });
+  }
+
+  const apiKey = import.meta.env.RESEND_API_KEY || process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    return new Response(JSON.stringify({ error: 'Contact form is not configured yet' }), { status: 503 });
+  }
+
+  const resend = new Resend(apiKey);
+
+  const { error } = await resend.emails.send({
+    from: CONTACT_FROM,
+    to: CONTACT_TO,
+    replyTo: email,
+    subject: `New contact form submission from ${name}`,
+    text: [
+      `Name: ${name}`,
+      `Email: ${email}`,
+      company ? `Company: ${company}` : null,
+      '',
+      message,
+    ].filter(Boolean).join('\n'),
+  });
+
+  if (error) {
+    return new Response(JSON.stringify({ error: 'Failed to send message' }), { status: 502 });
+  }
+
+  return new Response(JSON.stringify({ ok: true }), { status: 200 });
+};

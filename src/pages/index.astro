@@ -237,7 +237,7 @@ const recentPosts = [...posts]
           <div class="fc-icon green">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="#22C55E"><path d="M12 2L4 5v6c0 5.25 3.4 10.15 8 11.93C16.6 21.15 20 16.25 20 11V5l-8-3zm-1.5 12.5l-3-3 1.06-1.06 1.94 1.94 4.44-4.44 1.06 1.06-5.5 5.5z"/></svg>
           </div>
-          <div class="fc-title">Bid/No-Bid Assessment</div>
+          <div class="fc-title">Bid Decision Assessment</div>
           <div class="fc-body">AI-powered scoring against your org profile. Evaluate fit across capability, past performance, and requirements before committing a single hour to pursuit.</div>
         </div>
         <div class="feat-card">
@@ -285,7 +285,7 @@ const recentPosts = [...posts]
           <div class="pv-stage"><div class="pv-left"><div class="pv-num">01</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#4F8EF7;"></div><div class="pv-badge" style="background:rgba(79,142,247,0.1);color:#4F8EF7;">Auto-Populated</div><div class="pv-title">Radar</div><div class="pv-body">Opportunities matching your NAICS codes, keywords, value range, and geography land here automatically. No manual searching required.</div></div></div>
           <div class="pv-stage"><div class="pv-left"><div class="pv-num">02</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#6366F1;"></div><div class="pv-badge" style="background:rgba(99,102,241,0.1);color:#6366F1;">Evaluating</div><div class="pv-title">Watch</div><div class="pv-body">Actively evaluating but not yet committed. Opens the Compatibility Score Breakdown — a 9-factor analysis with gap recommendations across insurance, NAICS, bonding, and more.</div></div></div>
           <div class="pv-stage"><div class="pv-left"><div class="pv-num">03</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#0EA5E9;"></div><div class="pv-badge" style="background:rgba(14,165,233,0.1);color:#0EA5E9;">Due Diligence</div><div class="pv-title">Qualify</div><div class="pv-body">Opens the Qualifying Review modal — full Opportunity Brief on the left, 7-question qualifying checklist on the right. Completing the checklist advances to Decision.</div></div></div>
-          <div class="pv-stage"><div class="pv-left"><div class="pv-num">04</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#F59E0B;"></div><div class="pv-badge" style="background:rgba(245,158,11,0.1);color:#F59E0B;">Commitment Gate</div><div class="pv-title">Decision</div><div class="pv-body">The Bid Decision Modal shows your compatibility score and Bid/No-Bid Assessment result. A required commitment checkbox locks in your pursuit and records a key business metric.</div></div></div>
+          <div class="pv-stage"><div class="pv-left"><div class="pv-num">04</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#F59E0B;"></div><div class="pv-badge" style="background:rgba(245,158,11,0.1);color:#F59E0B;">Commitment Gate</div><div class="pv-title">Decision</div><div class="pv-body">The Bid Decision Modal shows your compatibility score and Bid Decision Assessment result. A required commitment checkbox locks in your pursuit and records a key business metric.</div></div></div>
           <div class="pv-stage"><div class="pv-left"><div class="pv-num">05</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#22C55E;"></div><div class="pv-badge" style="background:rgba(34,197,94,0.1);color:#22C55E;">Active Pursuit</div><div class="pv-title">Pursuit</div><div class="pv-body">The Pursuit Room — a dedicated page for document assembly. Tracks all required RFP documents with status indicators and auto-detects matching org documents already on file.</div></div></div>
           <div class="pv-stage"><div class="pv-left"><div class="pv-num">06</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#EC4899;"></div><div class="pv-badge" style="background:rgba(236,72,153,0.1);color:#EC4899;">Proposal Building</div><div class="pv-title">Engage</div><div class="pv-body">The AI Proposal Builder generates every required section from your pursuit package. Each section is individually editable and regeneratable.</div></div></div>
           <div class="pv-stage"><div class="pv-left"><div class="pv-num">07</div><div class="pv-line"></div></div><div class="pv-card"><div class="pv-dot" style="background:#A78BFA;"></div><div class="pv-badge" style="background:rgba(167,139,250,0.1);color:#A78BFA;">Awaiting Decision</div><div class="pv-title">Submit</div><div class="pv-body">Proposal submitted. Log the expected award date and outcome. A win moves to Award. A loss moves to Lost — both archive and feed your dashboard analytics.</div></div></div>
@@ -306,23 +306,34 @@ const recentPosts = [...posts]
     <div class="container">
       <div class="eyebrow light reveal">Pricing</div>
       <h2 class="sec-title-l reveal rd1">START FREE.<br><span>SCALE</span> WHEN YOU'RE READY.</h2>
-      <p class="sec-sub-l reveal rd2">Three tiers for prime contractors. One flat tier for subcontractors. Built to reduce friction at every entry point.</p>
-
-      <div class="v-divider reveal rd2"><span class="v-divider-label">Prime Contractor Plans</span></div>
+      <p class="sec-sub-l reveal rd2">Four tiers, one platform. Built to reduce friction at every entry point — from your first look at the market to a full BD team.</p>
 
       <div class="pricing-grid reveal rd3">
         <div class="price-card">
-          <div class="pc-name">Scout</div>
+          <div class="pc-name">Free</div>
           <div class="pc-desc">For small businesses exploring local government contracting.</div>
           <div class="pc-price">Free</div>
           <div class="pc-period">&nbsp;</div>
           <a href="https://procurely-sigma.vercel.app/signup" class="pc-cta outline">Get Started Free</a>
           <div class="pc-divider"></div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Access to local procurement opportunity radar</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Pipeline tracking (up to 3 opportunities)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Company profile and compatibility scoring</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Market intelligence and agency research</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Community resources and guides</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>3 active opportunities in the pipeline</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Analyze-half pipeline access (Radar–Decision)</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>PCI Market Analytics</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Full profile with compatibility scoring &amp; Radar</div>
+        </div>
+        <div class="price-card">
+          <div class="pc-name">Scout</div>
+          <div class="pc-desc">For businesses ready to pursue and start teaming.</div>
+          <div class="pc-price">$29</div>
+          <div class="pc-period">/month</div>
+          <a href="https://procurely-sigma.vercel.app/signup" class="pc-cta outline">Start Scout Plan</a>
+          <div class="pc-divider"></div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Everything in Free, plus:</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>7 active opportunities in the pipeline</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Full pipeline view, every stage unlocked</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Alliance Stage teaming</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>10 commits/mo &amp; automated email reporting</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Access to Procurely Submit</div>
         </div>
         <div class="price-card featured">
           <div class="price-popular">Most Popular</div>
@@ -334,56 +345,31 @@ const recentPosts = [...posts]
           <div class="pc-divider"></div>
           <div class="pc-feat"><span class="pc-check">✓</span>Everything in Scout, plus:</div>
           <div class="pc-feat"><span class="pc-check">✓</span>Unlimited pipeline opportunities</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Bid/No-Bid Assessment (AI-powered)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Opportunity Workspace &amp; intelligence briefs</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Pursuit Room and document assembly</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>AI Proposal Builder (up to 10/mo)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Sub Match engine and teaming tools</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Priority support</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>AI-accelerated tools — Bid Decision Assessment, Proposal Builder &amp; more</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Agent Support through Pursuit, Engage &amp; Submit</div>
         </div>
         <div class="price-card">
           <div class="pc-name">Team</div>
           <div class="pc-desc">For established firms managing multiple pursuits.</div>
-          <div class="pc-price">$399</div>
+          <div class="pc-price">$199</div>
           <div class="pc-period">/month</div>
           <a href="https://procurely-sigma.vercel.app/signup" class="pc-cta outline">Start Team Plan</a>
           <div class="pc-divider"></div>
           <div class="pc-feat"><span class="pc-check">✓</span>Everything in Agent, plus:</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Unlimited proposals</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Multi-user access (up to 5 seats)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Team pipeline collaboration</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Advanced analytics and win rate tracking</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Custom compatibility scoring criteria</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Dedicated account rep</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Email org reports</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>2 seats included</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>+$99/mo per additional seat</div>
         </div>
       </div>
 
-      <div class="v-divider reveal rd2" style="margin-top: 48px;"><span class="v-divider-label">Subcontractor Plan</span></div>
-
-      <div class="sub-price-wrap reveal rd3">
-        <div class="sub-price-card">
-          <div class="spc-name">SUB PRO</div>
-          <div class="spc-tagline">For subcontractors connecting with prime contractors.</div>
-          <div class="spc-price">$29</div>
-          <div class="spc-period">/month</div>
-          <div class="spc-divider"></div>
-          <div class="spc-feat"><span class="spc-check">✓</span>Public subcontractor profile</div>
-          <div class="spc-feat"><span class="spc-check">✓</span>Sub Match visibility to prime contractors on the platform</div>
-          <div class="spc-feat"><span class="spc-check">✓</span>Teaming opportunity alerts</div>
-          <div class="spc-feat"><span class="spc-check">✓</span>Certification and capability statement tools</div>
-          <div class="spc-feat"><span class="spc-check">✓</span>Basic market intelligence</div>
-        </div>
-      </div>
-      <div class="sub-value-line reveal rd4">Less than one lunch. More visibility than any trade org membership.</div>
-
-      <div class="v-divider reveal rd2"><span class="v-divider-label">Premium Add-On</span></div>
+      <div class="v-divider reveal rd2" style="margin-top: 48px;"><span class="v-divider-label">Premium Add-On</span></div>
       <div class="wg-addon reveal rd3">
         <div class="wg-icon">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="#F59E0B"><path d="M12 2l2.939 6.472L22 9.385l-5.5 5.088 1.439 7.527L12 18.472l-5.939 3.528 1.439-7.527L2 9.385l7.061-.913L12 2z"/></svg>
         </div>
         <div>
-          <div class="wg-label">White Glove Submission</div>
-          <p class="wg-text"><strong>Need expert eyes on your proposal before it goes out?</strong> Our team reviews, revises, and submits your completed proposal on your behalf — ensuring it's compliant, competitive, and complete. Available on any plan. One-time fee per submission.</p>
+          <div class="wg-label">Procurely Submit</div>
+          <p class="wg-text"><strong>Need expert eyes on your proposal before it goes out?</strong> Our team reviews, revises, and submits your completed proposal on your behalf — ensuring it's compliant, competitive, and complete. Available starting on Scout. One-time fee per submission.</p>
         </div>
       </div>
     </div>
@@ -423,8 +409,8 @@ const recentPosts = [...posts]
     <a href="https://procurely-sigma.vercel.app/signup" class="cta-btn reveal rd2">Start for Free — procurely-sigma.vercel.app</a>
     <a href="https://calendly.com/operations-resona/welcome-to-procurely" target="_blank" class="cta-demo reveal rd3">Or book a demo →</a>
     <div class="cta-contact reveal rd4">
-      <a href="mailto:sales@resona.io">sales@resona.io</a> &nbsp;·&nbsp; <a href="#">resona.io</a>
-      <br>Procurely is a Resona.io product · Georgia-First Government Procurement Intelligence
+      <a href="/contact">Contact Us</a>
+      <br>Procurely is a Resona product · Georgia-First Government Procurement Intelligence
     </div>
   </section>
 
@@ -617,6 +603,8 @@ const recentPosts = [...posts]
   .pv-body  { font-size: 12.5px; color: var(--muted-l); line-height: 1.62; font-weight: 300; }
 
   /* ── PRICING (home-only additions) ────────────── */
+  .pricing-grid { grid-template-columns: repeat(4, 1fr); }
+  .pc-price { font-size: 40px; }
   .pc-cta { display: block; font-family: var(--font-m); font-size: 9px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; text-align: center; text-decoration: none; padding: 12px; border-radius: 2px; margin-bottom: 14px; transition: all 0.18s; }
   .pc-cta.primary { background: var(--blue); color: #ffffff; box-shadow: 0 3px 12px rgba(79,142,247,0.28); }
   .pc-cta.primary:hover { background: #3a7ef6; box-shadow: 0 6px 20px rgba(79,142,247,0.38); }
@@ -625,17 +613,6 @@ const recentPosts = [...posts]
   .v-divider { display: flex; align-items: center; gap: 20px; margin: 0 0 40px; }
   .v-divider::before, .v-divider::after { content: ''; flex: 1; height: 1px; background: var(--border-l); }
   .v-divider-label { font-family: var(--font-m); font-size: 8.5px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(13,13,13,0.3); white-space: nowrap; }
-
-  .sub-price-wrap { display: flex; justify-content: center; margin-bottom: 28px; }
-  .sub-price-card { background: var(--navy-mid); border: 1px solid rgba(79,142,247,0.18); border-radius: 3px; padding: 44px 52px; text-align: center; width: 100%; max-width: 460px; box-shadow: 0 0 0 1px rgba(79,142,247,0.08), 0 12px 40px rgba(0,0,0,0.22); }
-  .spc-name { font-family: var(--font-d); font-size: 26px; letter-spacing: 0.06em; color: rgba(255,255,255,0.8); margin-bottom: 4px; }
-  .spc-tagline { font-size: 12.5px; color: var(--muted-d); margin-bottom: 24px; font-weight: 300; }
-  .spc-price { font-family: var(--font-d); font-size: 80px; line-height: 0.88; color: #fff; }
-  .spc-period { font-size: 14px; color: rgba(255,255,255,0.35); margin-bottom: 28px; }
-  .spc-divider { height: 1px; background: var(--border-d); margin-bottom: 22px; }
-  .spc-feat { font-size: 13px; color: var(--muted-d); margin-bottom: 9px; display: flex; align-items: flex-start; gap: 10px; font-weight: 300; text-align: left; }
-  .spc-check { color: var(--green); font-size: 11px; flex-shrink: 0; margin-top: 2px; }
-  .sub-value-line { text-align: center; font-family: var(--font-m); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-l); margin-bottom: 44px; }
 
   .wg-addon { background: var(--gold-dim); border: 1px solid rgba(245,158,11,0.22); border-radius: 3px; padding: 24px 28px; display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; }
   .wg-icon { width: 44px; height: 44px; border-radius: 2px; background: rgba(245,158,11,0.15); border: 1px solid rgba(245,158,11,0.25); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
@@ -659,6 +636,9 @@ const recentPosts = [...posts]
     .hero__inner { grid-template-columns: 1fr; }
     .hero__widget-wrap { display: none; }
   }
+  @media (max-width: 900px) {
+    .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+  }
   @media (max-width: 640px) {
     .hero { padding: 96px 20px 64px; }
     .stat-grid-3, .stat-grid-2, .feat-grid-3 { grid-template-columns: 1fr; }
@@ -666,6 +646,6 @@ const recentPosts = [...posts]
     .blog-grid { grid-template-columns: 1fr; }
     .wg-addon { grid-template-columns: 1fr; text-align: center; }
     .wg-icon { margin: 0 auto; }
-    .sub-price-card { padding: 36px 28px; }
+    .pricing-grid { grid-template-columns: 1fr; }
   }
 </style>

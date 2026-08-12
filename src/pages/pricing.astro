@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
   title="Pricing — Procurely"
-  description="Procurely pricing — Scout (free), Agent ($149/mo), Team ($399/mo) for prime contractors. Sub Pro ($29/mo) for subcontractors. White Glove Submission available as a one-time add-on."
+  description="Procurely pricing — Free, Scout ($29/mo), Agent ($149/mo), and Team ($199/mo). Procurely Submit available starting on Scout."
 >
 
   <!-- ══ PAGE HERO ══════════════════════════════════ -->
@@ -15,14 +15,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <div>
         <div class="page-hero__eyebrow">Pricing</div>
         <h1 class="page-hero__title">START FREE.<br><span>SCALE</span> WHEN<br>YOU'RE READY.</h1>
-        <p class="page-hero__sub">No lock-ins. No hidden fees. Two distinct products — one for prime contractors chasing contracts, one for subcontractors building their teaming presence. Pick your lane.</p>
+        <p class="page-hero__sub">No lock-ins. No hidden fees. Four tiers, one platform — start exploring the Georgia market at no cost and scale up as your pipeline and team grow.</p>
       </div>
       <div class="page-hero__quick">
         <div class="phq-card">
           <div class="phq-left">
             <div class="phq-dot" style="background:#94A3B8;"></div>
             <div>
-              <div class="phq-name">Scout</div>
+              <div class="phq-name">Free</div>
               <div class="phq-desc">Explore the market risk-free</div>
             </div>
           </div>
@@ -32,12 +32,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
           <a href="https://procurely-sigma.vercel.app/signup" class="phq-btn ghost-btn">Get Started</a>
         </div>
+        <div class="phq-card">
+          <div class="phq-left">
+            <div class="phq-dot" style="background:var(--green);"></div>
+            <div>
+              <div class="phq-name">Scout</div>
+              <div class="phq-desc">Full pipeline, teaming &amp; Submit access</div>
+            </div>
+          </div>
+          <div class="phq-price-wrap">
+            <span class="phq-price">$29</span>
+            <span class="phq-period">/month</span>
+          </div>
+          <a href="https://procurely-sigma.vercel.app/signup" class="phq-btn" style="background:var(--green);color:#ffffff;">Start Scout</a>
+        </div>
         <div class="phq-card" style="border-color:rgba(79,142,247,0.25);background:rgba(79,142,247,0.06);">
           <div class="phq-left">
             <div class="phq-dot" style="background:var(--blue);"></div>
             <div>
               <div class="phq-name">Agent</div>
-              <div class="phq-desc">Full platform for active bidders</div>
+              <div class="phq-desc">AI-accelerated, unlimited pipeline</div>
             </div>
           </div>
           <div class="phq-price-wrap">
@@ -48,46 +62,63 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </div>
         <div class="phq-card">
           <div class="phq-left">
-            <div class="phq-dot" style="background:var(--green);"></div>
+            <div class="phq-dot" style="background:var(--gold);"></div>
             <div>
-              <div class="phq-name">Sub Pro</div>
-              <div class="phq-desc">For subcontractors building presence</div>
+              <div class="phq-name">Team</div>
+              <div class="phq-desc">Multi-seat orgs with org reporting</div>
             </div>
           </div>
           <div class="phq-price-wrap">
-            <span class="phq-price">$29</span>
+            <span class="phq-price">$199</span>
             <span class="phq-period">/month</span>
           </div>
-          <a href="https://procurely-sigma.vercel.app/signup" class="phq-btn" style="background:var(--green);color:#ffffff;">Join Sub Pro</a>
+          <a href="https://procurely-sigma.vercel.app/signup" class="phq-btn" style="background:var(--gold);color:var(--ink);">Start Team</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ══ PRIME PRICING ══════════════════════════════ -->
-  <section class="sec-light" id="prime-pricing">
+  <section class="sec-light" id="pricing">
     <div class="ghost dark">01</div>
     <div class="container">
-      <div class="eyebrow light reveal">Prime Contractor Plans</div>
+      <div class="eyebrow light reveal">Plans</div>
       <h2 class="sec-title-l reveal rd1" style="margin-bottom: 8px;">BUILT FOR EVERY<br>STAGE OF <span>GROWTH.</span></h2>
-      <p class="sec-sub-l reveal rd2">Start with Scout and explore the Georgia procurement market at no cost. Move to Agent when you're ready to pursue. Add your team when the pipeline demands it.</p>
+      <p class="sec-sub-l reveal rd2">Start free and explore the Georgia procurement market at no cost. Move to Scout when you're ready to pursue and team. Scale to Agent and Team as your pipeline and org grow.</p>
 
       <div class="pricing-grid reveal rd2">
-        <!-- Scout -->
+        <!-- Free -->
         <div class="price-card">
           <div class="pc-eyebrow">For Explorers</div>
-          <div class="pc-name">Scout</div>
+          <div class="pc-name">Free</div>
           <div class="pc-desc">For small businesses exploring local government contracting for the first time.</div>
           <div class="pc-price">Free</div>
           <div class="pc-period">No credit card required</div>
           <a href="https://procurely-sigma.vercel.app/signup" class="pc-cta outline">Get Started Free</a>
           <div class="pc-divider"></div>
           <span class="pc-section-label">What's included</span>
-          <div class="pc-feat"><span class="pc-check">✓</span>Access to local procurement opportunity radar</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Pipeline tracking (up to 3 opportunities)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Company profile and compatibility scoring</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Market intelligence and agency research</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Community resources and guides</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>3 active opportunities in the pipeline</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Analyze-half pipeline access (Radar, Watch, Qualify, Decision)</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>PCI Market Analytics</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Full profile with compatibility score matching and Radar</div>
+        </div>
+
+        <!-- Scout -->
+        <div class="price-card">
+          <div class="pc-eyebrow">For Getting Started</div>
+          <div class="pc-name">Scout</div>
+          <div class="pc-desc">For businesses ready to pursue opportunities and start teaming with others on the platform.</div>
+          <div class="pc-price">$29</div>
+          <div class="pc-period">/month · billed monthly</div>
+          <a href="https://procurely-sigma.vercel.app/signup" class="pc-cta outline">Start Scout Plan</a>
+          <div class="pc-divider"></div>
+          <span class="pc-section-label">Everything in Free, plus:</span>
+          <div class="pc-feat"><span class="pc-check">✓</span>7 active opportunities in the pipeline</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Full pipeline view — every stage unlocked</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Alliance Stage — team on opportunities with other businesses</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>10 commits per month</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Automated email reporting</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Access to Procurely Submit</div>
         </div>
 
         <!-- Agent -->
@@ -101,14 +132,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <a href="https://procurely-sigma.vercel.app/signup" class="pc-cta primary">Start Agent Plan</a>
           <div class="pc-divider"></div>
           <span class="pc-section-label">Everything in Scout, plus:</span>
-          <div class="pc-feat"><span class="pc-check">✓</span>Unlimited pipeline opportunities</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Bid Decision Assessment (AI-powered go/no-go)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Opportunity Workspace and full intelligence briefs</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Pursuit Room and document assembly</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>AI Proposal Builder (up to 10 proposals/mo)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Submission tracking and status management</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Sub Match engine and teaming tools</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Priority support</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Unlimited active opportunities in the pipeline</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>AI-accelerated tools — Bid Decision Assessment, Proposal Builder, and every AI feature we add</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Agent Support through the Action half of the pipeline (Pursuit, Engage, Submit)</div>
         </div>
 
         <!-- Team -->
@@ -116,18 +142,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <div class="pc-eyebrow">For Growing Teams</div>
           <div class="pc-name">Team</div>
           <div class="pc-desc">For established firms managing multiple active pursuits across a business development team.</div>
-          <div class="pc-price">$399</div>
+          <div class="pc-price">$199</div>
           <div class="pc-period">/month · billed monthly</div>
           <a href="https://procurely-sigma.vercel.app/signup" class="pc-cta outline">Start Team Plan</a>
           <div class="pc-divider"></div>
           <span class="pc-section-label">Everything in Agent, plus:</span>
-          <div class="pc-feat"><span class="pc-check">✓</span>Unlimited proposals</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Multi-user access (up to 5 seats)</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Team pipeline collaboration</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Advanced analytics and win rate tracking</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Custom compatibility scoring criteria</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Team training and onboarding support</div>
-          <div class="pc-feat"><span class="pc-check">✓</span>Dedicated account rep</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>Email org reports</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>2 seats included</div>
+          <div class="pc-feat"><span class="pc-check">✓</span>+$99/month per additional seat</div>
         </div>
       </div>
 
@@ -136,6 +158,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="comp-table-label">Feature Comparison</div>
         <div class="comp-sticky-header">
           <div class="csh-cell"></div>
+          <div class="csh-cell">Free</div>
           <div class="csh-cell">Scout</div>
           <div class="csh-cell featured">Agent</div>
           <div class="csh-cell">Team</div>
@@ -143,137 +166,43 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <table class="comp-table">
           <thead>
             <tr>
-              <th style="width:40%;">Feature</th>
-              <th class="th-tier" style="width:20%;">Free</th>
-              <th class="th-tier featured-col" style="width:20%;">$149/mo</th>
-              <th class="th-tier" style="width:20%;">$399/mo</th>
+              <th style="width:32%;">Feature</th>
+              <th class="th-tier" style="width:17%;">Free</th>
+              <th class="th-tier" style="width:17%;">$29/mo</th>
+              <th class="th-tier featured-col" style="width:17%;">$149/mo</th>
+              <th class="th-tier" style="width:17%;">$199/mo</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="group-row"><td colspan="1">Intelligence</td><td class="featured-col"></td><td class="featured-col"></td><td></td></tr>
-            <tr><td class="feat-col">Opportunity Radar</td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Market Intelligence &amp; Agency Research</td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Compatibility Scoring</td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">AI Intelligence Briefs (full opportunity scan)</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Bid Decision Assessment (AI go/no-go)</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr class="group-row"><td colspan="1">Pipeline</td><td class="featured-col"></td><td class="featured-col"></td><td></td></tr>
-            <tr><td class="feat-col">Pipeline opportunities</td><td class="td-center"><span class="check-limit">3 max</span></td><td class="td-center featured-col"><span class="check-yes">Unlimited</span></td><td class="td-center"><span class="check-yes">Unlimited</span></td></tr>
-            <tr><td class="feat-col">Velocity View</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Opportunity Workspace</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Pursuit Room &amp; Document Assembly</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Team Pipeline Collaboration</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr class="group-row"><td colspan="1">Proposals</td><td class="featured-col"></td><td class="featured-col"></td><td></td></tr>
-            <tr><td class="feat-col">AI Proposal Builder</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-limit">10 / mo</span></td><td class="td-center"><span class="check-yes">Unlimited</span></td></tr>
-            <tr><td class="feat-col">Submission Tracking</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">White Glove Submission (add-on)</td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr class="group-row"><td colspan="1">Teaming</td><td class="featured-col"></td><td class="featured-col"></td><td></td></tr>
-            <tr><td class="feat-col">Sub Match Engine</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Past Performance Tracker</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr class="group-row"><td colspan="1">Analytics &amp; Reporting</td><td class="featured-col"></td><td class="featured-col"></td><td></td></tr>
-            <tr><td class="feat-col">Dashboard Analytics</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Win Rate Tracking</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Custom Compatibility Scoring Criteria</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Advanced Reporting</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr class="group-row"><td colspan="1">Team &amp; Support</td><td class="featured-col"></td><td class="featured-col"></td><td></td></tr>
-            <tr><td class="feat-col">Team seats</td><td class="td-center"><span class="check-limit">1</span></td><td class="td-center featured-col"><span class="check-limit">1</span></td><td class="td-center"><span class="check-limit">Up to 5</span></td></tr>
-            <tr><td class="feat-col">Community Resources &amp; Guides</td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Priority Support</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Team Training &amp; Onboarding</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
-            <tr><td class="feat-col">Dedicated Account Rep</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr class="group-row"><td colspan="1">Pipeline</td><td></td><td></td><td class="featured-col"></td><td></td></tr>
+            <tr><td class="feat-col">Active opportunities in pipeline</td><td class="td-center"><span class="check-limit">3 max</span></td><td class="td-center"><span class="check-limit">7 max</span></td><td class="td-center featured-col"><span class="check-yes">Unlimited</span></td><td class="td-center"><span class="check-yes">Unlimited</span></td></tr>
+            <tr><td class="feat-col">Pipeline access</td><td class="td-center"><span class="check-limit">Analyze half only</span></td><td class="td-center"><span class="check-yes">Full pipeline</span></td><td class="td-center featured-col"><span class="check-yes">Full pipeline</span></td><td class="td-center"><span class="check-yes">Full pipeline</span></td></tr>
+            <tr><td class="feat-col">Alliance Stage (teaming)</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr><td class="feat-col">Commits per month</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-limit">10 / mo</span></td><td class="td-center featured-col"><span class="check-yes">Unlimited</span></td><td class="td-center"><span class="check-yes">Unlimited</span></td></tr>
+            <tr class="group-row"><td colspan="1">Intelligence</td><td></td><td></td><td class="featured-col"></td><td></td></tr>
+            <tr><td class="feat-col">PCI Market Analytics</td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr><td class="feat-col">Compatibility Scoring &amp; Radar</td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr><td class="feat-col">Bid Decision Assessment (AI go/no-go)</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr><td class="feat-col">AI Proposal Builder</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr class="group-row"><td colspan="1">Support &amp; Reporting</td><td></td><td></td><td class="featured-col"></td><td></td></tr>
+            <tr><td class="feat-col">Automated Email Reporting</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr><td class="feat-col">Agent Support (Action-half stages)</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr><td class="feat-col">Org-Wide Email Reports</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-no">—</span></td><td class="td-center featured-col"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr class="group-row"><td colspan="1">Submission &amp; Team</td><td></td><td></td><td class="featured-col"></td><td></td></tr>
+            <tr><td class="feat-col">Access to Procurely Submit</td><td class="td-center"><span class="check-no">—</span></td><td class="td-center"><span class="check-yes">✓</span></td><td class="td-center featured-col"><span class="check-yes">✓</span></td><td class="td-center"><span class="check-yes">✓</span></td></tr>
+            <tr><td class="feat-col">Seats included</td><td class="td-center"><span class="check-limit">1</span></td><td class="td-center"><span class="check-limit">1</span></td><td class="td-center featured-col"><span class="check-limit">1</span></td><td class="td-center"><span class="check-limit">2 + $99/seat</span></td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <!-- ══ SUB PRO ════════════════════════════════════ -->
-  <section class="sec-dark" id="sub-pro">
-    <div class="ghost">02</div>
-    <div class="container">
-      <div class="eyebrow green reveal">Sub Pro</div>
-      <h2 class="sec-title-d reveal rd1" style="margin-bottom: 8px;">A PRODUCT BUILT<br>FOR <span style="color:var(--green);">SUBCONTRACTORS.</span></h2>
-      <p class="sec-sub-d reveal rd2">Sub Pro isn't a watered-down prime plan. It's a purpose-built subcontractor product — designed specifically for the way subs win work. Get found. Get on teams. Build your reputation in the Georgia GovCon market.</p>
-
-      <div class="sub-hero reveal rd2">
-        <div class="sub-hero__copy">
-          <div class="sub-price-tag">Sub Pro</div>
-          <div class="sub-price-display">
-            <div class="sub-price-amount">$29</div>
-            <span class="sub-price-period">/month · no commitment · cancel anytime</span>
-          </div>
-          <p class="sub-tagline">Less than one lunch. More visibility than any trade org membership, industry directory, or networking event you've paid for this year.</p>
-          <div class="sub-cta-row">
-            <a href="https://procurely-sigma.vercel.app/signup" class="sub-cta-primary">Join Sub Pro</a>
-          </div>
-          <div class="sub-trust"><span>✓</span> No credit card required to explore &nbsp;·&nbsp; <span>✓</span> Cancel anytime</div>
-        </div>
-
-        <div class="sub-caps">
-          <div class="sub-cap">
-            <div class="sub-cap-icon" style="background:var(--green-dim);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#22C55E"><path d="M12 2L4 5v6c0 5.25 3.4 10.15 8 11.93C16.6 21.15 20 16.25 20 11V5l-8-3zm-1.5 12.5l-3-3 1.06-1.06 1.94 1.94 4.44-4.44 1.06 1.06-5.5 5.5z"/></svg>
-            </div>
-            <div>
-              <div class="sub-cap-title">Verified Badge</div>
-              <div class="sub-cap-body">Complete your profile and upload your active business license to earn the Verified Badge — the trust signal primes look for when building teaming rosters.</div>
-            </div>
-          </div>
-          <div class="sub-cap">
-            <div class="sub-cap-icon" style="background:var(--blue-dim);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#4F8EF7"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17a5 5 0 110-10 5 5 0 010 10zm0-8a3 3 0 100 6 3 3 0 000-6z"/></svg>
-            </div>
-            <div>
-              <div class="sub-cap-title">Public Profile &amp; Sub Match Visibility</div>
-              <div class="sub-cap-body">Your capability statement, Index Codes, service counties, and certifications are visible to every prime on the platform actively searching for teaming partners.</div>
-            </div>
-          </div>
-          <div class="sub-cap">
-            <div class="sub-cap-icon" style="background:var(--gold-dim);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#F59E0B"><path d="M3.5 18.5l4-8 4 5 4-6 4 9H3.5z"/></svg>
-            </div>
-            <div>
-              <div class="sub-cap-title">Market Intelligence</div>
-              <div class="sub-cap-body">See the full Georgia procurement market — where contracts are flowing, which counties are active, and what categories are trending. Know where to position your firm before the next wave of bids posts.</div>
-            </div>
-          </div>
-          <div class="sub-cap">
-            <div class="sub-cap-icon" style="background:rgba(236,72,153,0.09);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#EC4899"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
-            </div>
-            <div>
-              <div class="sub-cap-title">Teaming Opportunity Alerts</div>
-              <div class="sub-cap-body">Get notified when primes are building teams for opportunities that match your capabilities — so you can reach out early, before the team is already set.</div>
-            </div>
-          </div>
-          <div class="sub-cap">
-            <div class="sub-cap-icon" style="background:rgba(99,102,241,0.09);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#6366F1"><path d="M3 12a1 1 0 011-1h3a1 1 0 011 1v7a1 1 0 01-1 1H4a1 1 0 01-1-1v-7zm6-5a1 1 0 011-1h3a1 1 0 011 1v12a1 1 0 01-1 1h-3a1 1 0 01-1-1V7zm6-3a1 1 0 011-1h3a1 1 0 011 1v15a1 1 0 01-1 1h-3a1 1 0 01-1-1V4z"/></svg>
-            </div>
-            <div>
-              <div class="sub-cap-title">Teaming Pipeline Tracker</div>
-              <div class="sub-cap-body">Track every prime relationship from first contact to proposal included — in a structured pipeline. Never lose a teaming opportunity because it fell out of your inbox.</div>
-            </div>
-          </div>
-          <div class="sub-cap">
-            <div class="sub-cap-icon" style="background:var(--green-dim);">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#22C55E"><path d="M6 2a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6H6zm0 2h7v5h5v11H6V4zm2 8a1 1 0 000 2h8a1 1 0 000-2H8zm0 4a1 1 0 000 2h5a1 1 0 000-2H8zm6-8h-1.5L14 5.5V8z"/></svg>
-            </div>
-            <div>
-              <div class="sub-cap-title">Certification &amp; Capability Statement Tools</div>
-              <div class="sub-cap-body">Upload your capability statement, list your certifications (MBE, WBE, VBE, and more), and ensure primes have everything they need to make the teaming call fast.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ WHITE GLOVE ════════════════════════════════ -->
+  <!-- ══ PRO SUBMIT ═════════════════════════════════ -->
   <section class="sec-light2" id="pro-submit">
-    <div class="ghost dark">03</div>
+    <div class="ghost dark">02</div>
     <div class="container">
       <div class="eyebrow gold reveal">Premium Add-On</div>
-      <h2 class="sec-title-l reveal rd1">PRO SUBMIT —<br><span>EXPERT EYES.</span><br>CLEAN SUBMISSION.</h2>
+      <h2 class="sec-title-l reveal rd1">PROCURELY SUBMIT —<br><span>EXPERT EYES.</span><br>CLEAN SUBMISSION.</h2>
       <p class="sec-sub-l reveal rd2">You've done the hard work. You found the opportunity, qualified it, built your proposal. When it matters most — when there's a real contract on the line — let Procurely's team take it across the finish line.</p>
 
       <div class="wg-layout reveal rd2">
@@ -306,22 +235,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <div class="ci-sym" style="color:var(--gold);">!</div>
             </div>
             <div>
-              <p class="callout-text-l"><strong>Available on any plan.</strong> Pro Submit is a standalone service — it doesn't require a specific tier. Prime contractors on Scout, Agent, or Team can all add Pro Submit to any proposal at the Submission stage.</p>
+              <p class="callout-text-l"><strong>Available starting on Scout.</strong> Procurely Submit is a standalone service — every paid tier can add it to any proposal at the Submission stage.</p>
             </div>
           </div>
         </div>
 
         <div class="wg-cta-card">
           <div>
-            <div class="wg-cta-tag">Pro Submit</div>
+            <div class="wg-cta-tag">Procurely Submit</div>
             <div class="wg-cta-title">EXPERT EYES ON YOUR PROPOSAL.</div>
             <div class="wg-cta-price">One-Time Fee</div>
             <div class="wg-cta-price-sub">Per submission · pricing based on scope</div>
-            <div class="wg-cta-desc">By the time you reach submission, you've already done the hard part. White Glove ensures nothing gets left on the table at the finish line — every compliance requirement met, every evaluation criterion addressed, submitted correctly and on time.</div>
+            <div class="wg-cta-desc">By the time you reach submission, you've already done the hard part. Procurely Submit ensures nothing gets left on the table at the finish line — every compliance requirement met, every evaluation criterion addressed, submitted correctly and on time.</div>
           </div>
           <div>
-            <a href="mailto:sales@resona.io" class="wg-cta-btn">Contact Us to Learn More</a>
-            <div class="wg-note">Reach out to sales@resona.io · We'll scope it from there</div>
+            <a href="/contact" class="wg-cta-btn">Contact Us to Learn More</a>
+            <div class="wg-note">Reach out and we'll scope it from there</div>
           </div>
         </div>
       </div>
@@ -330,24 +259,24 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   <!-- ══ FAQ ════════════════════════════════════════ -->
   <section class="sec-light" id="faq">
-    <div class="ghost dark">04</div>
+    <div class="ghost dark">03</div>
     <div class="container">
       <div class="eyebrow light reveal">FAQ</div>
       <h2 class="sec-title-l reveal rd1">QUESTIONS WE<br>HEAR <span>EVERY DAY.</span></h2>
-      <p class="sec-sub-l reveal rd2">Real answers — not marketing copy. If something isn't covered here, reach out to sales@resona.io.</p>
+      <p class="sec-sub-l reveal rd2">Real answers — not marketing copy. If something isn't covered here, <a href="/contact">reach out</a>.</p>
 
       <div class="faq-grid reveal rd2">
         <div class="faq-card">
           <div class="faq-q">Can I switch plans at any time?</div>
-          <div class="faq-a">Yes. You can upgrade from Scout to Agent or Agent to Team at any time — your pipeline and data carry over. Downgrading takes effect at the end of your current billing cycle.</div>
+          <div class="faq-a">Yes. You can upgrade from Free to Scout, Scout to Agent, or Agent to Team at any time — your pipeline and data carry over. Downgrading takes effect at the end of your current billing cycle.</div>
         </div>
         <div class="faq-card">
           <div class="faq-q">Is there a contract or commitment?</div>
-          <div class="faq-a">No contracts, no commitments. All plans are billed monthly and can be cancelled at any time. Your data is yours — we don't hold it hostage if you leave.</div>
+          <div class="faq-a">No contracts, no commitments. All paid plans are billed monthly and can be cancelled at any time. Your data is yours — we don't hold it hostage if you leave.</div>
         </div>
         <div class="faq-card">
-          <div class="faq-q">Is Sub Pro separate from the prime plans?</div>
-          <div class="faq-a">Yes. Sub Pro is a completely separate product track designed specifically for subcontractors. It's not a limited version of Agent — it's a different product built for a different audience and a different workflow.</div>
+          <div class="faq-q">What's the difference between the Analyze and Action halves of the pipeline?</div>
+          <div class="faq-a">Analyze covers Radar, Watch, Qualify, and Decision — everything up through deciding whether to pursue. Action covers Pursuit, Engage, and Submit — everything after you commit. Free only unlocks Analyze; Scout and above unlock the full pipeline.</div>
         </div>
         <div class="faq-card">
           <div class="faq-q">Does Procurely cover federal contracting?</div>
@@ -358,8 +287,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <div class="faq-a">The Bid Decision Assessment scores each opportunity against your org profile across 9 weighted factors — Index Code alignment, past performance, bonding capacity, insurance coverage, geographic reach, and more. It gives you an objective go/no-go recommendation before you commit any time to pursuit. Available on Agent and Team plans.</div>
         </div>
         <div class="faq-card">
-          <div class="faq-q">What is Pro Submit and when should I use it?</div>
-          <div class="faq-a">Pro Submit is our expert proposal review and submission service — available as a one-time add-on at the end of your proposal lifecycle. Our team reviews your completed proposal for compliance and competitiveness, revises where needed, and submits on your behalf. Use it when the contract matters enough that you want expert eyes before it goes out.</div>
+          <div class="faq-q">What is Procurely Submit and when should I use it?</div>
+          <div class="faq-a">Procurely Submit is our expert proposal review and submission service — available as a one-time add-on at the end of your proposal lifecycle, starting on the Scout tier. Our team reviews your completed proposal for compliance and competitiveness, revises where needed, and submits on your behalf. Use it when the contract matters enough that you want expert eyes before it goes out.</div>
         </div>
         <div class="faq-card">
           <div class="faq-q">What happens to my data if I cancel?</div>
@@ -367,7 +296,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </div>
         <div class="faq-card">
           <div class="faq-q">How quickly can I get started?</div>
-          <div class="faq-a">Scout and Sub Pro are instant — sign up, complete your org profile, and you're in the platform. Agent and Team plans activate immediately on signup. Most users see their first matched opportunities within minutes of completing their profile.</div>
+          <div class="faq-a">Every tier is instant — sign up, complete your org profile, and you're in the platform. Paid tiers activate immediately on signup. Most users see their first matched opportunities within minutes of completing their profile.</div>
         </div>
       </div>
     </div>
@@ -376,12 +305,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <!-- ══ CTA ════════════════════════════════════════ -->
   <section class="cta-section">
     <h2 class="cta-title reveal">PICK YOUR PLAN.<br>START TODAY.</h2>
-    <p class="cta-sub reveal rd1">No credit card required for Scout or Sub Pro exploration.</p>
+    <p class="cta-sub reveal rd1">No credit card required to start on Free.</p>
     <a href="https://procurely-sigma.vercel.app/signup" class="cta-btn reveal rd2">Get Started Free</a>
     <a href="https://calendly.com/operations-resona/welcome-to-procurely" target="_blank" class="cta-demo reveal rd3">Have questions first? Book a demo →</a>
     <div class="cta-contact reveal rd4">
-      <a href="mailto:sales@resona.io">sales@resona.io</a> &nbsp;·&nbsp; <a href="#">resona.io</a>
-      <br>Procurely is a Resona.io product · Georgia-First Government Procurement Intelligence
+      <a href="/contact">Contact Us</a>
+      <br>Procurely is a Resona product · Georgia-First Government Procurement Intelligence
     </div>
   </section>
 
@@ -389,6 +318,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <style>
   :global(body) { background: var(--paper); color: var(--ink); }
+
+  .sec-sub-l a { color: var(--blue); }
 
   /* ── PAGE HERO OVERRIDES (two-column, shorter, forced dark) ──── */
   .page-hero { min-height: 46vh; padding: 120px 48px 72px; background: var(--navy); }
@@ -410,14 +341,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .phq-btn.ghost-btn:hover { border-color: rgba(255,255,255,0.5); color: #fff; }
 
   /* ── PRICING CARD OVERRIDES (richer main-page version) ───────── */
-  .price-card { padding: 32px 26px; border: 0.5px solid var(--border-l); }
+  .pricing-grid { grid-template-columns: repeat(4, 1fr); }
+  .price-card { padding: 28px 22px; border: 0.5px solid var(--border-l); }
   .price-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,0.09); transform: translateY(-2px); }
   .price-card.featured:hover { box-shadow: 0 16px 48px rgba(13,13,13,0.28); }
   .pc-eyebrow { font-family: var(--font-m); font-size: 8px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted-l); margin-bottom: 8px; }
   .price-card.featured .pc-eyebrow { color: var(--muted-d); }
   .pc-name { font-size: 18px; }
   .pc-desc { margin-bottom: 20px; line-height: 1.55; }
-  .pc-price { font-size: 60px; }
+  .pc-price { font-size: 48px; }
   .pc-period { margin-bottom: 22px; margin-top: 2px; }
   .pc-cta { display: block; font-family: var(--font-m); font-size: 9px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; text-align: center; text-decoration: none; padding: 12px; border-radius: 2px; margin-bottom: 22px; transition: all 0.18s; }
   .pc-cta.primary { background: var(--blue); color: #ffffff; box-shadow: 0 3px 12px rgba(79,142,247,0.28); }
@@ -450,33 +382,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .th-tier { text-align: center; }
   .td-center { text-align: center; }
   .comp-table-label { font-family: var(--font-m); font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted-l); margin-bottom: 12px; display: block; }
-  .comp-sticky-header { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 0; margin-bottom: 0; }
+  .comp-sticky-header { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 0; margin-bottom: 0; }
   .csh-cell { padding: 12px 18px; font-family: var(--font-d); font-size: 18px; letter-spacing: 0.06em; }
   .csh-cell.featured { background: var(--ink); color: #fff; }
   .csh-cell:not(.featured) { color: var(--ink); }
 
-  /* ── SUB PRO SECTION ──────────────────────────── */
-  .sub-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
-  .sub-price-display { margin-bottom: 28px; }
-  .sub-price-amount { font-family: var(--font-d); font-size: 88px; line-height: 0.88; color: #fff; letter-spacing: 0.01em; }
-  .sub-price-period { font-size: 15px; color: var(--muted-d); font-weight: 300; margin-top: 4px; display: block; }
-  .sub-price-tag { display: inline-block; font-family: var(--font-m); font-size: 8px; letter-spacing: 0.16em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; background: var(--green-dim); color: var(--green); border: 1px solid rgba(34,197,94,0.2); margin-bottom: 20px; }
-  .sub-tagline { font-size: 16px; color: rgba(255,255,255,0.65); line-height: 1.7; font-weight: 300; margin-bottom: 28px; max-width: 420px; }
-  .sub-cta-row { display: flex; gap: 10px; align-items: center; margin-bottom: 24px; }
-  .sub-cta-primary { font-family: var(--font-m); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #fff; text-decoration: none; background: var(--green); padding: 13px 26px; border-radius: 2px; display: inline-block; transition: background 0.18s, transform 0.18s; box-shadow: 0 3px 14px rgba(34,197,94,0.25); }
-  .sub-cta-primary:hover { background: #1db553; transform: translateY(-1px); }
-  .sub-trust { font-family: var(--font-m); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-d2); }
-  .sub-trust span { color: var(--green); }
-
-  .sub-caps { display: flex; flex-direction: column; gap: 2px; }
-  .sub-cap { background: var(--navy-mid); padding: 18px 22px; display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: center; transition: background 0.2s; border-left: 2px solid transparent; }
-  .sub-cap:hover { background: var(--navy-light); border-left-color: var(--green); }
-  .sub-cap-icon { width: 36px; height: 36px; border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .sub-cap-icon svg { display: block; }
-  .sub-cap-title { font-weight: 500; font-size: 13.5px; color: rgba(255,255,255,0.9); margin-bottom: 2px; }
-  .sub-cap-body { font-size: 12px; color: rgba(255,255,255,0.55); line-height: 1.55; font-weight: 300; }
-
-  /* ── WHITE GLOVE ──────────────────────────────── */
+  /* ── PROCURELY SUBMIT ──────────────────────────── */
   .wg-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
   .wg-steps { display: flex; flex-direction: column; gap: 2px; margin-bottom: 24px; }
   .wg-step { background: rgba(245,158,11,0.04); border: 1px solid rgba(245,158,11,0.12); border-radius: 3px; padding: 20px 22px; display: grid; grid-template-columns: 36px 1fr; gap: 14px; align-items: flex-start; }
@@ -504,12 +415,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   ════════════════════════════════════════════════ */
   @media (max-width: 768px) {
     .page-hero__inner { grid-template-columns: 1fr; }
-    .sub-hero { grid-template-columns: 1fr; gap: 40px; }
     .wg-layout { grid-template-columns: 1fr; gap: 40px; }
+  }
+  @media (max-width: 900px) {
+    .pricing-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 640px) {
     .faq-grid { grid-template-columns: 1fr; }
     .comp-sticky-header { display: none; }
+    .pricing-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 480px) {
     .phq-card { grid-template-columns: 1fr; text-align: left; gap: 10px; }

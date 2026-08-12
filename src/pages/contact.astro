@@ -1,0 +1,139 @@
+---
+export const prerender = false;
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Contact — Procurely"
+  description="Get in touch with the Procurely team."
+>
+
+  <section class="page-hero">
+    <div class="page-hero__mesh"></div>
+    <div class="page-hero__grid-lines"></div>
+    <div class="page-hero__inner">
+      <div class="page-hero__eyebrow">Get in Touch</div>
+      <h1 class="page-hero__title">CONTACT US</h1>
+      <p class="page-hero__sub">Questions about Procurely, pricing, or Pro Submit? Send us a note and we'll get back to you.</p>
+    </div>
+  </section>
+
+  <section class="sec-light">
+    <div class="container contact-container">
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="contact-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="contact-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="contact-field">
+          <label for="company">Company <span>(optional)</span></label>
+          <input type="text" id="company" name="company" autocomplete="organization" />
+        </div>
+        <div class="contact-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="contact-submit">Send Message</button>
+        <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  :global(body) { background: var(--paper); color: var(--ink); }
+
+  .page-hero { min-height: 38vh; padding: 120px 48px 64px; }
+
+  .contact-container { max-width: 620px; }
+
+  .contact-form { display: flex; flex-direction: column; gap: 20px; }
+
+  .contact-field { display: flex; flex-direction: column; gap: 8px; }
+
+  .contact-field label { font-family: var(--font-m); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-l); }
+  .contact-field label span { text-transform: none; letter-spacing: 0; color: var(--muted-l); opacity: 0.7; }
+
+  .contact-field input,
+  .contact-field textarea {
+    font-family: var(--font-b);
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--border-l);
+    border-radius: 2px;
+    padding: 12px 14px;
+    resize: vertical;
+    transition: border-color 0.18s;
+  }
+
+  .contact-field input:focus,
+  .contact-field textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+  }
+
+  .contact-submit {
+    align-self: flex-start;
+    font-family: var(--font-m);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--blue);
+    border: none;
+    padding: 15px 36px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.18s, transform 0.18s;
+  }
+
+  .contact-submit:hover { background: #3a7ef6; transform: translateY(-1px); }
+  .contact-submit:disabled { opacity: 0.6; cursor: default; transform: none; }
+
+  .contact-status { font-size: 13px; color: var(--muted-l); min-height: 18px; }
+  .contact-status.success { color: #16A34A; }
+  .contact-status.error { color: #DC2626; }
+</style>
+
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement | null;
+  const status = document.getElementById('contact-status');
+  const submitBtn = form?.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!status || !submitBtn) return;
+
+    const data = Object.fromEntries(new FormData(form).entries());
+
+    submitBtn.disabled = true;
+    status.textContent = 'Sending…';
+    status.className = 'contact-status';
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+
+      if (!res.ok) throw new Error('Request failed');
+
+      status.textContent = "Thanks — we'll be in touch soon.";
+      status.className = 'contact-status success';
+      form.reset();
+    } catch {
+      status.textContent = 'Something went wrong. Please try again in a moment.';
+      status.className = 'contact-status error';
+    } finally {
+      submitBtn.disabled = false;
+    }
+  });
+</script>
