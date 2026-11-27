@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import vercel from '@astrojs/vercel';
 
 export default defineConfig({
-  site: 'https://procurely.vercel.app',
+  site: 'https://procurely.resonabrands.com',
   integrations: [sitemap()],
   adapter: vercel(),
 });
