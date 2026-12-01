@@ -27,7 +27,7 @@ export const posts: Post[] = [
   {
     slug: 'compatibility-scoring-explained',
     title: "How Procurely's Compatibility Scoring Works",
-    description: 'A behind-the-scenes look at the 9 factors that determine whether an opportunity is a strong match for your business — and why each one matters.',
+    description: 'A behind-the-scenes look at the 8 factors that determine whether an opportunity is a strong match for your business — and why each one matters.',
     category: 'Product',
     pubDate: '2025-05-08',
     readTime: '5 min read',

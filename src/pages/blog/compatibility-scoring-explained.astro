@@ -21,42 +21,38 @@ const frontmatter = posts.find((p) => p.slug === 'compatibility-scoring-explaine
   Here's exactly what goes into it and why each factor is weighted the way it is.
 </p>
 
-<h2>The 9 scoring factors</h2>
+<h2>The 8 scoring factors</h2>
 
 <p>
-  <strong>Index Code Match — 25 points.</strong> The highest-weighted factor. This checks whether your registered service and commodity codes (NIGP codes for state/local procurement) align with the codes associated with the opportunity. A code match is the primary technical filter — if your business doesn't do this type of work, no other factor matters.
+  <strong>Index Code Match — 25 points.</strong> The highest-weighted factor. This checks whether your registered index codes (NIGP and NAICS) line up with the codes on the opportunity. An exact match scores full points; a match on the first four digits scores partially; a match on the first two digits scores a little. If your business does not do this type of work, no other factor matters.
 </p>
 
 <p>
-  <strong>Primary Service Match — 20 points.</strong> Beyond formal codes, this evaluates how well your primary services map to the opportunity's stated scope. Pulled from the service keywords in your org profile and compared against the opportunity description.
+  <strong>Primary Service Match — 20 points.</strong> Do your primary service keyword and the opportunity's primary service keyword match? This comes from the service keywords in your company profile.
 </p>
 
 <p>
-  <strong>Past Performance — 15 points.</strong> Do you have documented past performance in your org profile that's relevant to this opportunity? Past performance is one of the most heavily weighted evaluation criteria in government procurement. We reflect that in the scoring.
+  <strong>Past Performance — 15 points.</strong> Past performance you have logged with the same agency scores highest (15), the same county next (10), and the same state after that (5). Past performance is one of the most heavily weighted evaluation criteria in government procurement, and the score reflects it.
 </p>
 
 <p>
-  <strong>Secondary Service Match — 10 points.</strong> Evaluates alignment on secondary services and capabilities beyond the primary scope. Relevant for opportunities that bundle multiple service types.
+  <strong>Secondary Service Match — 10 points.</strong> Do your secondary services overlap with the opportunity's? A secondary match on top of a primary match scores 10; a secondary match on its own scores 5.
 </p>
 
 <p>
-  <strong>Contract Value Range — 10 points.</strong> Is the contract's estimated value within the range you've indicated as your target in your org profile? A contract that's significantly above your typical range carries execution risk. A contract significantly below may not be worth the pursuit cost.
+  <strong>Contract Value — 10 points.</strong> The opportunity's maximum value is checked against the annual revenue range in your profile. If the contract fits within that range, or it states no value, you score 10. A contract larger than your range scores 0, and so does an unset range on an opportunity that states a value, so a complete profile helps.
 </p>
 
 <p>
-  <strong>Due Date Proximity — 10 points.</strong> How much runway do you have before the submission deadline? This factor scores based on whether you have sufficient time to prepare a competitive proposal given the complexity typically associated with this contract type.
+  <strong>Due Date — 10 points.</strong> How much time do you have? Opportunities with 21 or more days left score 10. With fewer days, the score drops by half a point for each day you are short, and a passed deadline scores 0.
 </p>
 
 <p>
-  <strong>Geographic Match — 5 points.</strong> State and local agencies frequently prefer or require vendors with a local presence. This factor evaluates whether your registered business location aligns with the agency's jurisdiction.
+  <strong>Geographic Match — 8 points.</strong> State and local agencies often prefer vendors with a local presence. You score 8 if the opportunity is in your state or your service counties. A remote-capable business that is outside the area scores 4.
 </p>
 
 <p>
-  <strong>Set-Aside Eligibility — 3 points.</strong> If the opportunity is a set-aside (MWBE, veteran-owned, 8(a), HUBZone, etc.), this checks whether your certifications match the set-aside type. A matching set-aside is a significant competitive advantage; a non-matching set-aside on a restricted contract is a disqualifier.
-</p>
-
-<p>
-  <strong>Opportunity Recency — 2 points.</strong> A small factor that reflects how recently the opportunity was posted. Fresher opportunities give you more time and indicate active procurement activity.
+  <strong>Opportunity Recency — 2 points.</strong> A small factor for freshness: 2 points if the opportunity was posted in the last 14 days, 1 point if it was posted in the last 30.
 </p>
 
 <h2>What the score means in practice</h2>
@@ -76,7 +72,7 @@ const frontmatter = posts.find((p) => p.slug === 'compatibility-scoring-explaine
 </p>
 
 <p>
-  A cleaning company with strong past performance in commercial facilities might be an excellent fit for a county government custodial contract and a poor fit for a school district food service contract — even though both are state/local government procurement. The contract details, value, timing, and set-aside type all change the calculation. That's why the score runs against the full opportunity each time.
+  A cleaning company with strong past performance in commercial facilities might be an excellent fit for a county government custodial contract and a poor fit for a school district food service contract — even though both are state/local government procurement. The contract details, value, timing, and location all change the calculation. That's why the score runs against the full opportunity each time.
 </p>
 
 <h2>How to improve your scores</h2>
@@ -89,8 +85,8 @@ const frontmatter = posts.find((p) => p.slug === 'compatibility-scoring-explaine
   <li>Complete your Org Readiness Profile fully — especially service codes and past performance entries</li>
   <li>Add all relevant NIGP codes to your index codes section</li>
   <li>Document past performance with specific contract values, agency names, and performance periods</li>
-  <li>Keep your certifications current and accurately reflected in your profile</li>
-  <li>Set a realistic contract value range that reflects your actual capacity</li>
+  <li>Keep your certifications current and accurately reflected in your profile (they matter for the Bid Decision Assessment, even though they are not part of the score)</li>
+  <li>Set your annual revenue range, so contract value can be scored against it</li>
 </ul>
 
 <p>

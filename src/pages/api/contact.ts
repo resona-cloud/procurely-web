@@ -3,7 +3,7 @@ export const prerender = false;
 import type { APIRoute } from 'astro';
 import { Resend } from 'resend';
 
-const CONTACT_TO = 'sales@resona.io';
+const CONTACT_TO = 'info@procurely.io';
 const CONTACT_FROM = import.meta.env.CONTACT_FROM_EMAIL || process.env.CONTACT_FROM_EMAIL || 'Procurely <onboarding@resend.dev>';
 
 export const POST: APIRoute = async ({ request }) => {
@@ -18,9 +18,20 @@ export const POST: APIRoute = async ({ request }) => {
   const email = typeof body.email === 'string' ? body.email.trim() : '';
   const company = typeof body.company === 'string' ? body.company.trim() : '';
   const message = typeof body.message === 'string' ? body.message.trim() : '';
+  const honeypot = typeof body.website === 'string' ? body.website.trim() : '';
+
+  // A real visitor never sees the hidden "website" field. Answer as if it worked so a bot learns nothing.
+  if (honeypot) {
+    return new Response(JSON.stringify({ ok: true }), { status: 200 });
+  }
 
   if (!name || !email || !message) {
     return new Response(JSON.stringify({ error: 'Name, email, and message are required' }), { status: 400 });
+  }
+
+  const emailLooksValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  if (!emailLooksValid || name.length > 200 || email.length > 320 || company.length > 200 || message.length > 5000) {
+    return new Response(JSON.stringify({ error: 'Please check your details and try again' }), { status: 400 });
   }
 
   const apiKey = import.meta.env.RESEND_API_KEY || process.env.RESEND_API_KEY;

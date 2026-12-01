@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
   title="Privacy Policy — Procurely"
-  description="Procurely's privacy policy."
+  description="Procurely's Privacy Policy."
 >
 
   <section class="page-hero">
@@ -18,7 +18,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   <section class="sec-light">
     <div class="container">
-      <p class="stub-text">This page is being updated. For questions, <a href="/contact">contact us</a>.</p>
+      <p class="stub-text">Procurely's Privacy Policy is kept inside the product, so the version you read is always the one that applies to your account.</p>
+      <p class="stub-text"><a class="legal-btn" href="https://www.procurely.io/privacy" rel="noopener">Read the Privacy Policy</a></p>
+      <p class="stub-text">Questions? <a href="/contact">Contact us</a> or write to Procurely, 1050 Crown Pointe Pkwy, Dunwoody, GA 30338.</p>
     </div>
   </section>
 
@@ -26,5 +28,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <style>
   .stub-text { font-size: 16px; color: var(--muted-l); font-weight: 300; line-height: 1.7; max-width: 560px; }
+  .stub-text { margin-bottom: 20px; }
   .stub-text a { color: var(--blue); }
+  .legal-btn { display: inline-block; font-family: var(--font-m); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #fff !important; background: var(--blue); padding: 14px 32px; border-radius: 2px; text-decoration: none; }
 </style>
