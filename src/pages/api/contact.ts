@@ -4,7 +4,7 @@ import type { APIRoute } from 'astro';
 import { Resend } from 'resend';
 
 const CONTACT_TO = 'info@procurely.io';
-const CONTACT_FROM = import.meta.env.CONTACT_FROM_EMAIL || process.env.CONTACT_FROM_EMAIL || 'Procurely <onboarding@resend.dev>';
+const CONTACT_FROM = import.meta.env.CONTACT_FROM_EMAIL || process.env.CONTACT_FROM_EMAIL || 'Procurely <info@procurely.io>';
 
 export const POST: APIRoute = async ({ request }) => {
   let body: Record<string, unknown>;
