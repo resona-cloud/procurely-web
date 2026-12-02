@@ -86,7 +86,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
       <div class="why-grid reveal rd2">
         <div class="why-copy">
-          <p>Georgia's procurement market is real, active, and measurable. <strong>Billions of dollars flow through state agencies, county governments, and municipalities every year</strong> and some of it is set aside for small businesses. The market isn't closed to small firms; it's just hard to see.</p>
+          <p>Georgia's procurement market is real, active, and measurable. <strong>Georgia's state budget for fiscal year 2026 is $67.2 billion across all funds,</strong> and counties, cities, and school districts spend on top of that. Not all of it is contracted out, but some of what is gets set aside for small businesses. The market isn't closed to small firms; it's just hard to see.</p>
+          <p class="src-note">Source: <a href="https://gbpi.org/georgia-revenue-and-funding-primer-for-state-fiscal-year-2026/" target="_blank" rel="noopener">Georgia Budget &amp; Policy Institute, Georgia Revenue and Funding Primer for State Fiscal Year 2026</a>.</p>
           <p>Most small businesses hear about contracts through word of mouth, a colleague's tip, or a last-minute email, and by then there's no time to prepare a competitive proposal. The firms that win consistently are often the ones who saw the opportunity first and had time to prepare, which matters more than being the most capable.</p>
           <p>The Procurely Capital Index is meant to change that. It turns reviewed solicitation data into a readable market view that's visible to every Procurely user, refreshed as opportunities are published and closed, and saved as weekly snapshots, with a breakdown by the signals that drive pursuit decisions.</p>
         </div>
@@ -438,6 +439,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   /* ── WHY IT MATTERS ───────────────────────────── */
   .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; margin-bottom: 48px; }
+  .why-copy p.src-note { font-size: 12px; margin-top: -8px; }
+  .why-copy p.src-note a { color: var(--blue); }
   .why-copy p { font-size: 15px; color: var(--muted-l); line-height: 1.75; font-weight: 300; margin-bottom: 18px; }
   .why-copy p:last-child { margin-bottom: 0; }
   .why-copy strong { color: var(--ink); font-weight: 500; }
